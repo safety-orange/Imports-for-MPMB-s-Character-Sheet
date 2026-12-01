@@ -116,7 +116,7 @@ AddSubClass("barbarian", "wild heart", {
 			minlevel: 14,
 			description: " [choose one benefit per Rage]" + desc([
 				" \u2022 ***Falcon***. I have a Fly Speed equal to my Speed if I'm not wearing any armor.",
-				" \u2022 ***Lion***. Any enemy within 5 ft of me has Disadvantage on attacks against others than me.",
+				" \u2022 ***Lion***. Enemies within 5 ft of me have Disadvantage on attacks against others than me.",
 				" \u2022 ***Ram***. When I hit a Large or smaller creature with a melee attack, I can knock it Prone.",
 			]),
 		},
@@ -1164,7 +1164,7 @@ AddSubClass("fighter", "battle master", {
 				source: [["PHB24", 94]],
 				minlevel: 3,
 				description: ' #[Select option with "Choose Feature"]#' + desc("I gain proficiency with one type of Artisan's Tools and in one skill from the Fighter list. Use the \"Choose Feature\" button to select a skill."),
-				toolProfs: [["Artisan's Tools", 1]],
+				toolProfs: [["An Artisan's Tools", 1]],
 				choices: ["Acrobatics", "Animal Handling", "Athletics", "History", "Insight", "Intimidation", "Persuasion", "Perception", "Survival"],
 			};
 			for (var i = 0; i < a.choices.length; i++) {
@@ -3633,15 +3633,14 @@ BackgroundList["artisan"] = {
 	source: [["PHB24", 178]],
 	scorestxt: "+2 to one and +1 to another -or- +1 to all three: Strength, Dexterity, and Intelligence",
 	skills: ["Investigation", "Persuasion"],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	gold: 32,
 	equipleft: [
 		["Artisan's tools (same as proficiency)", "", 5],
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Pouch", "", 1],
-		["Belt pouch (with coins)", "", 1],
+		["Pouch", 2, 1],
 	],
 	feature: "Artisan",
 	// from PHB'14 (Guild Artisan):
@@ -3721,11 +3720,10 @@ BackgroundList["charlatan"] = {
 	gold: 15,
 	equipleft: [
 		["Forgery kit", "", 5],
-		["Costume clothes", "", 1],
+		["Costume", "", 4],
 	],
 	equipright: [
 		["Fine clothes", "", 6],
-		["Belt pouch (with coins)", "", 1],
 	],
 	feature: "Charlatan",
 	// from PHB'14:
@@ -3786,17 +3784,16 @@ BackgroundList["entertainer"] = {
 	source: [["PHB24", 180]],
 	scorestxt: "+2 to one and +1 to another -or- +1 to all three: Strength, Dexterity, and Charisma",
 	skills: ["Acrobatics", "Performance"],
-	toolProfs: [["Musical Instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	gold: 11,
 	equipleft: [
-		["Costume clothes", 2, 1],
+		["Costume", 2, 1],
 		["Mirror", "", 0.5],
 		["Perfume", "", ""],
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Musical instrument (choose one)", "", 1],
-		["Belt pouch (with coins)", "", 1],
+		["Musical instrument (same as proficiency)", "", 1],
 	],
 	feature: "Entertainer",
 	// from PHB'14:
@@ -3864,14 +3861,13 @@ BackgroundList["farmer"] = {
 	toolProfs: [["Carpenter's Tools", "Str"]],
 	gold: 30,
 	equipleft: [
+		["Carpenter's tools", "", 6],
+		["Healer's kit", "", 3],
 		["Iron pot", "", 10],
 		["Shovel", "", 5],
-		["Healer's kit", "", 3],
-		["Carpenter's tools", "", 6],
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Belt pouch (with coins)", "", 1],
 		["Sickle", "", 2],
 	],
 	equip1stPage: {
@@ -3941,16 +3937,15 @@ BackgroundList["guard"] = {
 	source: [["PHB24", 181]],
 	scorestxt: "+2 to one and +1 to another -or- +1 to all three: Strength, Intelligence, and Wisdom",
 	skills: ["Athletics", "Perception"],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	gold: 12,
 	equipleft: [
-		["Manacles", "", 6],
-		["Hooded lantern", "", 2],
 		["Gaming set (same as proficiency)", "", ""],
+		["Hooded lantern", "", 2],
+		["Manacles", "", 6],
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Belt pouch (with coins)", "", 1],
 		["Spear", "", 3],
 		["Light crossbow", "", 5],
 		["Crossbow bolt case, with:", "", 1],
@@ -3982,7 +3977,6 @@ BackgroundList["guide"] = {
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Belt pouch (with coins)", "", 1],
 		["Shortbow", "", 2],
 		["Quiver, with:", "", 1],
 		["- Arrows", 20, 0.05],
@@ -4065,7 +4059,6 @@ BackgroundList["hermit"] = {
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Belt pouch (with coins)", "", 1],
 		["Quarterstaff", "", 4],
 	],
 	equip1stPage: {
@@ -4139,8 +4132,7 @@ BackgroundList["merchant"] = {
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Pouch", "", 1],
-		["Belt pouch (with coins)", "", 1],
+		["Pouch", 2, 1],
 	],
 	feature: "Merchant",
 	// from PHB'14 (Guild Merchant variant for the Guild Artisan):
@@ -4165,7 +4157,7 @@ BackgroundList["noble"] = {
 	source: [["PHB24", 183]],
 	scorestxt: "+2 to one and +1 to another -or- +1 to all three: Strength, Intelligence, and Charisma",
 	skills: ["History", "Persuasion"],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	gold: 25,
 	equipleft: [
 		["Gaming set (same as proficiency)", "", ""],
@@ -4173,7 +4165,6 @@ BackgroundList["noble"] = {
 	],
 	equipright: [
 		["Fine clothes", "", 6],
-		["Purse (with coins)", "", 1],
 	],
 	feature: "Noble",
 	// from PHB'14:
@@ -4233,7 +4224,6 @@ BackgroundList["sailor"] = {
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Belt pouch (with coins)", "", 1],
 		["Dagger", "", 1],
 	],
 	equip1stPage: {
@@ -4299,7 +4289,6 @@ BackgroundList["scribe"] = {
 	],
 	equipright: [
 		["Fine clothes", "", 6],
-		["Belt pouch (with coins)", "", 1],
 	],
 	feature: "Scribe",
 };
@@ -4323,8 +4312,7 @@ BackgroundList["wayfarer"] = {
 	],
 	equipright: [
 		["Traveler's clothes", "", 4],
-		["Pouch", "", 1],
-		["Belt pouch (with coins)", "", 1],
+		["Pouch", 2, 1],
 		["Dagger", 2, 1],
 	],
 	equip1stPage: {
@@ -4463,7 +4451,7 @@ FeatsList["crafter"] = {
 			["Woodcarver's Tools", "Club, Greatclub, Quarterstaff"],
 		],
 	],
-	toolProfs: [["Artisan's Tools", 3]],
+	toolProfs: [["An Artisan's Tools", 3]],
 	toNotesPage: [
 		{
 			name: "Fast Crafting",
@@ -4529,7 +4517,7 @@ FeatsList["musician"] = {
 		"***Instrument Training***. You gain proficiency with three Musical Instruments of your choice.",
 		"***Encouraging Song***. As you finish a Short or Long Rest, you can play a song on a Musical Instrument with which you have proficiency and give Heroic Inspiration to allies who hear the song. The number of allies you can affect in this way equals your Proficiency Bonus.",
 	],
-	toolProfs: [["Musical Instrument", 3]],
+	toolProfs: [["A Musical Instrument", 3]],
 };
 FeatsList["tavern brawler"] = {
 	name: "Tavern Brawler",
@@ -4580,8 +4568,8 @@ FeatsList["actor"] = {
 	prereqeval: function (v) {
 		return v.characterLevel >= 4 && What("Cha") >= 13;
 	},
-	description: "While disguised as a specific person, I have Advantage on Charisma (Deception or Performance) checks to convince others that I am that person. I am able to mimic the sounds and speech of others. Wisdom (Insight) check (DC 8 + Cha mod + Prof Bonus) to determine the effect is faked. [+1 Charisma]",
-	calculate: 'var dc = 8 + Number(How("Proficiency Bonus")) + Number(What("Cha Mod")); event.value = "While disguised as a specific person, I have Advantage on Charisma (Deception or Performance) checks to convince others that I am that person. I am able to mimic the sounds and speech of others. DC " + dc + " (8 + Cha mod + Prof Bonus) Wisdom (Insight) check to determine the effect is faked. [+1 Charisma]"',
+	description: "While disguised as a specific person, I have Advantage on Charisma (Deception or Performance) checks to convince others that I am that person. I am able to mimic the sounds and speech of others. DC 11 (8 + Cha mod + Prof Bonus) Wisdom (Insight) check to determine the effect is faked. [+1 Charisma]",
+	calculate: "var dc = 8 + Number(How('Proficiency Bonus')) + Number(What('Cha Mod')); event.value = event.value.replace(/DC \\d+/, 'DC ' + dc);",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase your Charisma score by 1, to a maximum of 20.",
@@ -4815,7 +4803,7 @@ FeatsList["durable"] = {
 	],
 	scores: [0, 0, 1, 0, 0, 0],
 	savetxt: {
-		text: ["Adv on Death Saves"],
+		text: ["**Adv on** Death Saves"],
 	},
 	action: [["bonus action", "Speedy Recovery (1 HD)"]],
 };
@@ -5012,7 +5000,7 @@ FeatsList["inspiring leader"] = {
 	prereqeval: function (v) {
 		return v.characterLevel >= 4 && (What("Wis") >= 13 || What("Cha") >= 13);
 	},
-	description: "When I finish a Short or Long Rest, I can give an inspiring performance. Up to six allies (which can include myself) within 30 ft who witness this performance each gain Temporary Hit Points equal to my character level plus the modifier of the ability increased by this feat. [+1 Wisdom or Charisma]",
+	description: "When I finish a Short or Long Rest, I can give an inspiring performance. I can choose up to six allies within 30 ft (or five and myself) who witness this performance to each gain 6 Temporary Hit Points (my character level + my ABILITY modifier). [+1 ABILITY]",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase your Wisdom or Charisma score by 1, to a maximum of 20.",
@@ -5021,11 +5009,11 @@ FeatsList["inspiring leader"] = {
 	choices: ["Wisdom", "Charisma"],
 	choicesNotInMenu: true,
 	"wisdom": {
-		calculate: 'event.value = "When I finish a Short or Long Rest, I can give an inspiring performance. I can choose up to six allies (or five and myself) within 30 ft of myself who witness this performance to each gain " + ( Number(What("Character Level")) + Number(What("Wis Mod")) ) + " Temporary Hit Points (= character level + Wisdom modifier). [+1 Wisdom]";',
+		calculate: 'var ability = "Wisdom"; var tempHP = Number(What(ability.substring(0,3) + " Mod")) + Number(What("Character Level")); event.value = event.value.replace(/ABILITY/g, ability).replace(/\\d+ (Temporary Hit Points)/, tempHP + " $1");',
 		scores: [0, 0, 0, 0, 1, 0],
 	},
 	"charisma": {
-		calculate: 'event.value = "When I finish a Short or Long Rest, I can give an inspiring performance. I can choose up to six allies (or five and myself) within 30 ft of myself who witness this performance to each gain " + ( Number(What("Character Level")) + Number(What("Cha Mod")) ) + " Temporary Hit Points (= character level + Charisma modifier). [+1 Charisma]";',
+		calculate: 'var ability = "Charisma"; var tempHP = Number(What(ability.substring(0,3) + " Mod")) + Number(What("Character Level")); event.value = event.value.replace(/ABILITY/g, ability).replace(/\\d+ (Temporary Hit Points)/, tempHP + " $1");',
 		scores: [0, 0, 0, 0, 0, 1],
 	},
 };
@@ -5409,7 +5397,7 @@ FeatsList["poisoner"] = {
 	prereqeval: function (v) {
 		return v.characterLevel >= 4;
 	},
-	description: "As a Bonus Action, I can apply poison to weapon/ammo, lasting for 1 min or until used to damage. Creatures damaged this way must make a Con save (DC 8 + PB + mod) or take 2d8 Poison dmg and be Poisoned until my next turn ends. Poison dmg I deal ignores Resistance. I can create poisons. See Notes page.",
+	description: "Poison damage I deal ignores Resistance. As a Bonus Action, I can apply poison to " + (typePF ? "weapon/ammo" : "a weapon or piece of ammo") + ", lasting for 1 min or until used to damage. Creatures damaged this way must make a DC 10 Con save" + (typePF ? "" : " (8 + ABI mod + Prof Bonus)") + " or take 2d8 Poison damage and be Poisoned until my next turn ends. I can create poisons, see Notes. [+1 ABI]",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase your Dexterity or Intelligence score by 1, to a maximum of 20.",
@@ -5425,7 +5413,7 @@ FeatsList["poisoner"] = {
 	choices: ["Dexterity", "Intelligence"],
 	choicesNotInMenu: true,
 	"dexterity": {
-		calculate: 'var abi = "Dex";\n var dc = 8 + Number(How("Proficiency Bonus")) + Number(What(abi + " Mod"));\n event.value = "As a Bonus Action, I can apply poison to weapon/ammo, lasting for 1 min or until used to damage. Creatures damaged this way must make a DC " + dc + " Con save or take 2d8 Poison damage and be Poisoned until my next turn ends. Poison damage I deal ignores Resistance. I can create poisons. See Notes page. [+1 " + abi + "]";',
+		calculate: 'var abi = "Dex"; var dc = 8 + Number(How("Proficiency Bonus")) + Number(What(abi + " Mod")); event.value = event.value.replace(/ABI/g, abi).replace(/DC \\d+/, "DC " + dc);',
 		scores: [0, 1, 0, 0, 0, 0],
 		toNotesPage: [{
 			name: "Brew Poison",
@@ -5438,7 +5426,7 @@ FeatsList["poisoner"] = {
 		}],
 	},
 	"intelligence": {
-		calculate: 'var abi = "Int";\n var dc = 8 + Number(How("Proficiency Bonus")) + Number(What(abi + " Mod"));\n event.value = "As a Bonus Action, I can apply poison to weapon/ammo, lasting for 1 min or until used to damage. Creatures damaged this way must make a DC " + dc + " Con save or take 2d8 Poison damage and be Poisoned until my next turn ends. Poison damage I deal ignores Resistance. I can create poisons. See Notes page. [+1 " + abi + "]";',
+		calculate: 'var abi = "Int"; var dc = 8 + Number(How("Proficiency Bonus")) + Number(What(abi + " Mod")); event.value = event.value.replace(/ABI/g, abi).replace(/DC \\d+/, "DC " + dc);',
 		scores: [0, 0, 0, 1, 0, 0],
 		toNotesPage: [{
 			name: "Brew Poison",
@@ -5712,8 +5700,15 @@ FeatsList["shield master"] = {
 	prereqeval: function (v) {
 		return v.characterLevel >= 4 && v.shieldProf;
 	},
-	description: "##Shield Bash##. Once per turn after I hit a creature in 5 ft during the Attack action, I can have it make a Str save (DC 8 + Str mod + PB) or be pushed 5 ft away or knocked Prone. ##Interpose Shield##. As a Reaction when I succeed on a Dex save to halve damage, I can interpose my shield to avoid all damage. [+1 Str]",
-	calculate: 'var dc = 8 + Number(How("Proficiency Bonus")) + Number(What("Str Mod"));\n var txt = ["##Shield Bash##. Once per turn after I hit a creature in 5 ft during the Attack action, I can have it make a DC " + dc + " (8+Str+PB) Str save or be pushed 5 ft away or knocked Prone.", "##Interpose Shield##. As a Reaction when I succeed on a Dex save to halve damage, I can interpose my shield to avoid all the damage."];\n if (typePF) { txt.reverse(); };\n event.value = txt.join("\\n") + " [+1 Strength]";',
+	description: function () {
+		var txt = [
+			"##Shield Bash##. Once per turn after I hit a creature in 5 ft during the Attack action, I can have it make a DC 10 Str save (8" + (typePF ? " + Str m + " : "+Str+") + "Prof B) or be pushed 5 ft away or knocked Prone.",
+			"##Interpose Shield##. As a Reaction when I succeed on a Dex save to halve damage, I can interpose my shield to avoid all the damage.",
+		];
+		if (typePF) txt.reverse();
+		return txt.join("\n") + (typePF ? " [+1 Str]" : " [+1 Strength]");
+	}(),
+	calculate: "var dc = 8 + Number(How('Proficiency Bonus')) + Number(What('Str Mod')); event.value = event.value.replace(/DC \\d+/, 'DC ' + dc);",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase your Strength score by 1, to a maximum of 20.",
@@ -6097,7 +6092,7 @@ FeatsList["war caster"] = {
 		"***Somatic Components***. You can perform the Somatic components of spells even when you have weapons or a Shield in one or both hands.",
 	],
 	action: [["reaction", "Reactive Spell"]],
-	savetxt: { text: "Adv on Con (Concentration) saves" },
+	savetxt: { text: "**Adv on** Con (Concentration) saves" },
 	choices: ["Intelligence", "Wisdom", "Charisma"],
 	choicesNotInMenu: true,
 	"intelligence": {
@@ -6173,8 +6168,8 @@ FeatsList["interception"] = {
 	name: "Interception",
 	source: [["PHB24", 209]],
 	type: "fighting style",
-	description: "As a Reaction when a creature I can see hits another creature within 5 ft of me with an attack, I can reduce the damage dealt by 1d10 plus my Proficiency Bonus. I must be holding a Shield or a Simple or Martial weapon to do this.",
-	calculate: 'event.value = "As a Reaction when a creature I can see hits another creature within 5 ft of me with an attack, I can reduce the damage dealt by 1d10 plus my Proficiency Bonus (1d10+" + Number(How("Proficiency Bonus")) + "). I must be holding a Shield or a Simple or Martial weapon to do this.";',
+	description: "As a Reaction when a creature I can see hits another creature within 5 ft of me with an attack, I can reduce the damage dealt by 1d10+2 (1d10 plus my Proficiency Bonus). I must be holding a Shield or a Simple or Martial weapon to do this.",
+	calculate: 'var profB = Number(How("Proficiency Bonus")); var profBonusStr = profB > 0 ? "+" + profB : profB === 0 ? "" : profB; event.value = event.value.replace(/1d10([+-]\\d+)?/, "1d10" + profBonusStr);',
 	descriptionClassFeature: desc("As a Reaction when a creature I can see hits another within 5 ft of me, I can use a Shield or Simple/Martial weapon I'm holding to reduce the damage done by 1d10 + Prof" + (typePF ? "iciency" : "") + " Bonus."),
 	descriptionFull: "When a creature you can see hits another creature within 5 feet of you with an attack roll, you can take a Reaction to reduce the damage dealt to the target by 1d10 plus your Proficiency Bonus. You must be holding a Shield or a Simple or Martial weapon to use this Reaction.",
 	action: [["reaction", "Interception Fighting Style"]],
@@ -6247,8 +6242,8 @@ FeatsList["boon of energy resistance"] = {
 	type: "epic boon",
 	prerequisite: "Level 19+",
 	prereqeval: function (v) { return v.characterLevel >= 19; },
-	description: "I gain ***Resistance*** to two non-physical damage types, which I can change after a Long Rest. ***Energy Redirection***. As a reaction when I take these types of damage, I can have a creature I can see within 60 ft make a Dex save DC 8 + Con mod + Prof Bonus, or take 2d12+Con mod damage of the same type.",
-	calculate: 'var conMod = Number(What("Con Mod")), profB = Number(How("Proficiency Bonus")); var conModStr = conMod > 0 ? "+" + conMod : conMod === 0 ? "" : conMod; event.value = "I gain ***Resistance*** to two non-physical damage types, which I can change after a Long Rest. ***Energy Redirection***. As a reaction when I take these types of damage, I can have a creature I can see within 60 ft make a Dex save DC " + (8+conMod+profB) + " (8 + Con mod + Prof Bonus) or take 2d12" + conModStr + " (Con mod) damage of the same type.";',
+	description: "I gain ***Resistance*** to two non-physical damage types, which I can change after a Long Rest. ***Energy Redirection***. As a Reaction when I take these types of damage, I can have a creature I can see within 60 ft make a DC 13 Dex save (8" + (typePF ? "+Con mod+Prof B" : " + Con mod + Prof Bonus") + "), or take 2d12+0 (Con mod) damage of the same type.",
+	calculate: 'var conMod = Number(What("Con Mod")); var dc = 8 + conMod + Number(How("Proficiency Bonus")); var conModStr = conMod > 0 ? "+" + conMod : conMod === 0 ? "" : conMod; event.value = event.value.replace(/DC \\d+/, "DC " + dc).replace(/2d12([+-]\\d+)?/, "2d12" + conModStr);',
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 30.",
@@ -6338,13 +6333,15 @@ FeatsList["boon of speed"] = {
 };
 
 [ // Add ability score choices to the epic boons
-	["boon of energy resistance", true, false],
-	["boon of fortitude", true, false],
-	["boon of recovery", true, true],
-	["boon of skill", false, false],
-	["boon of speed", false, false],
+	{ key: "boon of energy resistance", bAddNameAbbreviations: true, bAddDescriptionAbbreviations: typePF },
+	{ key: "boon of fortitude", bAddNameAbbreviations: true },
+	{ key: "boon of recovery", bAddNameAbbreviations: true, bAddDescriptionAbbreviations: true },
+	{ key: "boon of skill" },
+	{ key: "boon of speed" },
 ].forEach(function (entry) {
 	addAbilityScoreChoicesToFeat(FeatsList[entry[0]], false, 30, entry[1], entry[2]);
+	if (entry.iScoresMaximum === undefined) entry.iScoresMaximum = 30;
+	addAbilityScoreChoicesToFeat(FeatsList[entry.key], entry.abilities, entry.iScoresMaximum, entry.bAddNameAbbreviations, entry.bAddDescriptionAbbreviations);
 });
 
 
@@ -6435,7 +6432,7 @@ SpellsList["arcane gate"] = {
 };
 SpellsList["arcane vigor"] = {
 	name: "Arcane Vigor",
-	classes: ["sorcerer", "wizard"],
+	classes: ["artificer", "sorcerer", "wizard"],
 	source: [["PHB24", 242]],
 	level: 2,
 	school: "Abjur",
@@ -6575,7 +6572,7 @@ SpellsList["blinding smite"] = {
 };
 SpellsList["circle of power"] = {
 	name: "Circle of Power",
-	classes: ["cleric", "paladin", "wizard"],
+	classes: ["artificer", "cleric", "paladin", "wizard"],
 	source: [["PHB24", 250]],
 	level: 5,
 	school: "Abjur",

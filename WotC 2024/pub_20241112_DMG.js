@@ -106,6 +106,7 @@ FeatsList["charm of animal conjuring"] = {
 	recovery: "\u2013",
 	spellFirstColTitle: "Ch",
 	allowUpCasting: false,
+	spellcastingAbility: "class", // assumption, not clear in RAW
 	spellcastingBonus: [{
 		name: "3 times",
 		spells: ["conjure animals"],
@@ -228,6 +229,7 @@ FeatsList["observatory charm"] = {
 	description: "After spending a Long Rest in my Observatory in my Bastion, I gain a magical Charm that lasts for 7 days or until I use it. The Charm allows me to cast *Contact Other Plane* without expending a spell slot. I can't gain this Charm again while I still have it.",
 	descriptionFull: "You can use your Observatory to peer into the far corners of Wildspace and the Astral Plane. After spending a Long Rest in your Observatory in your Bastion, you gain a magical Charm that lasts for 7 days or until you use it. The Charm allows you to cast *Contact Other Plane* without expending a spell slot. You can't gain this Charm again while you still have it.",
 	spellFirstColTitle: "Us",
+	spellcastingAbility: "class", // assumption, not clear in RAW
 	spellcastingBonus: [{
 		name: "One-time use",
 		spells: ["contact other plane"],
