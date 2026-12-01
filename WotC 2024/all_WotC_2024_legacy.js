@@ -1,7 +1,7 @@
-if (sheetVersion < 24002000) { throw "This add-on script was made for a newer version of the sheet (v24.2.0). Please use the latest version and try again.\n\nYou can get the different versions at www.flapkan.com.\n\nFrom v24.0.0 onwards, the sheet uses the 2024 (5.5e) rules, while lower versions use the 5e (2014) rules."; };
+if (sheetVersion < 24002001) { throw "This add-on script was made for a newer version of the sheet (v24.2.1). Please use the latest version and try again.\n\nYou can get the different versions at www.flapkan.com.\n\nFrom v24.0.0 onwards, the sheet uses the 2024 (5.5e) rules, while lower versions use the 5e (2014) rules."; };
 
 var iFileName = "all_WotC_2024_legacy.js";
-RequiredSheetVersion("24.2.0");
+RequiredSheetVersion("24.2.1");
 
 // legacy_20140715_LMoP.js
 // This file adds the magic items from the Lost Mines of Phandelver adventure from the D&D 5e starter set to MPMB's Character Record Sheet that have not (yet) been replaced in any rulebook for the 5.5e (2024) rules
@@ -173,7 +173,7 @@ SourceList["P"] = {
 // Races
 RaceList["half-elf"] = {
 	regExpSearch: /^(?=.*half)(?=.*(elf|elv|drow|silvanesti|qualinesti|grugach|kagonesti)).*$/i,
-	name: "Half-Elf",
+	name: "Half-Elf ", // trailing space is intentional so that if included, this is selected over EFA-Khoravar because its name is longer
 	source: [["SRD", 6], ["P", 39]],
 	plural: "Half-elves",
 	size: 3,
@@ -2362,7 +2362,7 @@ BackgroundList["harborfolk"] = {
 		"I almost always cheat. I can't help myself.",
 		"I am a secret informant for the Hawks. I send them reports about everything I see and hear, even what my friends and allies are up to.",
 	],
-	toolProfs: [["Gaming Set", 1], "Vehicles (Water)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (Water)"],
 	lifestyle: "poor",
 };
 BackgroundList["mulmaster aristocrat"] = {
@@ -2425,7 +2425,7 @@ BackgroundList["mulmaster aristocrat"] = {
 		"My family has lost everything. I must keep up appearances, lest we become a laughingstock.",
 		"I have no artistic sense. I hide that fact behind extreme opinions and have become a trendsetter.",
 	],
-	toolProfs: [["Artisan's Tools", 1], ["Musical Instrument", 1]],
+	toolProfs: [["An Artisan's Tools", 1], ["Musical Instrument", 1]],
 	lifestyle: "wealthy",
 };
 BackgroundList["phlan refugee"] = {
@@ -2489,7 +2489,7 @@ BackgroundList["phlan refugee"] = {
 		"I am unable to keep secrets. A secret is just an untold story.",
 		"When something goes wrong, it's never my fault.",
 	],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: [1],
 	lifestyle: "modest",
 };
@@ -3653,7 +3653,7 @@ BackgroundList["cormanthor refugee"] = {
 		"I am a moocher. I am so used to others providing for me that I have come to expect everyone to do it.",
 		"I believe the gods have cursed me, my family, and all of the Cormanthor refugees. We are all doomed, doomed I tell you!",
 	],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: ["Elvish"],
 	lifestyle: "poor",
 };
@@ -5332,7 +5332,7 @@ BackgroundList["clan crafter"] = {
 		["Belt pouch (with coins and 10 gp gem)", "", 1],
 	],
 	feature: "Respect of the Stout Folk",
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: ["Dwarvish"],
 	lifestyle: "comfortable",
 };
@@ -5469,7 +5469,7 @@ BackgroundList["far traveler"] = {
 		"Sightseer",
 		"Wanderer",
 	],
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "modest",
 };
@@ -5499,7 +5499,7 @@ BackgroundList["inheritor"] = {
 		"Written story, song, poem, or secret",
 		"Tattoo or other body marking",
 	],
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 };
@@ -5517,7 +5517,7 @@ BackgroundList["knight of the order"] = {
 	],
 	feature: "Knightly Regard",
 	extra: ["Name your Knightly Order"],
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "comfortable",
 };
@@ -5535,7 +5535,7 @@ BackgroundList["mercenary veteran"] = {
 	],
 	feature: "Mercenary Life",
 	extra: ["Name your Mercenary Company"],
-	toolProfs: [["Gaming Set", 1], "Vehicles (Land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (Land)"],
 	lifestyle: "modest",
 };
 BackgroundList["urban bounty hunter"] = {
@@ -5550,7 +5550,7 @@ BackgroundList["urban bounty hunter"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	feature: "Ear to the Ground",
-	toolProfs: [["Gaming Set, Instrument, or Thieves' Tools", 2]],
+	toolProfs: [["A Gaming Set, Instrument, or Thieves' Tools", 2]],
 	lifestyle: "poor",
 };
 BackgroundList["uthgardt tribe member"] = {
@@ -5566,7 +5566,7 @@ BackgroundList["uthgardt tribe member"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	feature: "Uthgardt Heritage",
-	toolProfs: [["Artisan's Tools or Musical Instrument", 1]],
+	toolProfs: [["An Artisan's Tools or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "poor",
 };
@@ -5586,7 +5586,7 @@ BackgroundList["waterdhavian noble"] = {
 		["Purse (with coins)", "", 1],
 	],
 	feature: "Kept in Style",
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 };
@@ -5848,7 +5848,7 @@ BackgroundList["black fist double agent"] = {
 		"My desire for vengeance often gets me into trouble.",
 		"I am spendthrift, and share my wealth with the patrons of my favorite tavern.",
 	],
-	toolProfs: ["Disguise Kit", ["Artisan's Tools or Gaming Set", 1]],
+	toolProfs: ["Disguise Kit", ["An Artisan's Tools or Gaming Set", 1]],
 	lifestyle: "modest",
 };
 BackgroundList["dragon casualty"] = {
@@ -5935,7 +5935,7 @@ BackgroundList["iron route bandit"] = {
 	name: "Iron Route Bandit",
 	source: [["AL:CoS", 5]],
 	skills: ["Animal Handling", "Stealth"],
-	toolProfs: [["Gaming Set", 1], "Vehicles (Land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (Land)"],
 	gold: 5,
 	equipleft: [
 		["Backpack, with:", "", 5],
@@ -6000,7 +6000,7 @@ BackgroundList["phlan insurgent"] = {
 	name: "Phlan Insurgent",
 	source: [["AL:CoS", 6]],
 	skills: ["Stealth", "Survival"],
-	toolProfs: [["Artisan's Tools", 1], "Vehicles (Land)"],
+	toolProfs: [["An Artisan's Tools", 1], "Vehicles (Land)"],
 	gold: 5,
 	equipleft: [
 		["Caltrops", 20, 0.1],
@@ -6072,7 +6072,7 @@ BackgroundList["stojanow prisoner"] = {
 	name: "Stojanow Prisoner",
 	source: [["AL:CoS", 8]],
 	skills: ["Deception", "Perception"],
-	toolProfs: [["Gaming Set", 1], ["Thieves' Tools", "Dex"]],
+	toolProfs: [["A Gaming Set", 1], ["Thieves' Tools", "Dex"]],
 	gold: 10,
 	equipleft: [
 		["Small knife", "", 0.25],
@@ -14852,7 +14852,7 @@ BackgroundList["boros legionnaire"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Celestial, Draconic, Goblin, or Minotaur", 1]],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	feature: "Legion Station",
 	trait: [
 		"I approach every task with the same high degree of military precision.",
@@ -15159,7 +15159,7 @@ BackgroundList["izzet engineer"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Draconic, Goblin, or Vedalken", 1]],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Urban Infrastructure",
 	trait: [
 		"I have a hard time staying focused on ... oh, and my brain tends to jump from one ... did I mention focus?",
@@ -15301,7 +15301,7 @@ BackgroundList["rakdos cultist"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Abyssal or Giant", 1]],
-	toolProfs: [["Musical Instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	feature: "Fearsome Reputation",
 	trait: [
 		"I revel in mayhem, the more destructive the better.",
@@ -15382,7 +15382,7 @@ BackgroundList["selesnya initiate"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Elvish, Loxodon, or Sylvan", 1]],
-	toolProfs: [["Artisan's Tools or Musical Instrument", 1]],
+	toolProfs: [["An Artisan's Tools or Musical Instrument", 1]],
 	feature: "Conclave's Shelter",
 	trait: [
 		"I never raise my voice or lose my temper.",
@@ -17640,7 +17640,7 @@ BackgroundList["failed merchant"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Supply Chain",
 	trait: [
 		"I didn't have the cutthroat attitude necessary to succeed. I won't make that mistake again.",
@@ -17697,7 +17697,7 @@ BackgroundList["gambler"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	feature: "Never Tell Me the Odds",
 	trait: [
 		"I plan for every contingency. Leave nothing to chance!",
@@ -17753,7 +17753,7 @@ BackgroundList["plaintiff"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Legalese",
 	trait: [
 		"I can't believe I have a chance to join Acquisitions Incorporated! The fun I'm going to have!",
@@ -17810,7 +17810,7 @@ BackgroundList["rival intern"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Inside Informant",
 	trait: [
 		"My previous employer didn't respect me, and now I'll do whatever I can to gain respect.",
@@ -19404,7 +19404,7 @@ AddSubRace("human", "mark of making", {
 	source: [["E:RLW", 45]],
 	size: 3,
 	languageProfs: ["Common", 1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	skillstxt: null, // no Skillful
 	featsAdd: null, // no Versatile
 	trait: [
@@ -20361,12 +20361,12 @@ MagicItemsList["living gloves"] = {
 	"proficiency and expertise with chosen artisan's tools": {
 		name: "Living Gloves [Artisan's Tools]",
 		description: "These symbiotic gloves made of thin chitin and sinew bond with my skin once I attune to them. Removing them requires ending a curse, I can't do so or end the attunement voluntarily. They give me proficiency and Expertise with a set of artisan's tools of my choice (chosen when I attune to them).",
-		toolProfs: [["Artisan's Tools", 1]],
+		toolProfs: [["An Artisan's Tools", 1]],
 	},
 	"proficiency and expertise with chosen musical instrument": {
 		name: "Living Gloves [Musical Instrument]",
 		description: "These symbiotic gloves made of thin chitin and sinew bond with my skin once I attune to them. Removing them requires ending a curse, I can't do so or end the attunement voluntarily. They give me proficiency and Expertise with a musical instrument of my choice (chosen when I attune to them).",
-		toolProfs: [["Musical Instrument", 1]],
+		toolProfs: [["A Musical Instrument", 1]],
 	},
 }
 MagicItemsList["orb of shielding"] = {
@@ -20653,25 +20653,27 @@ CreatureList["valenar hawk"] = { // contributed by Nod_Hero
 	}],
 	notes: [{
 		name: "[Variant] Ancestral Traits (E:RLW 313)",
-		description: [
+		description: desc([
 			"Each Valenar animal can be customized with an ancestral gift, a supernatural trait granted by its ancestral spirit. Choose a trait or roll on the table below for each Valenar animal.",
-			" **d8**\t**Trait**",
-			"  1\t***Bestow Luck (1/Day)***. As a Bonus Action, the animal chooses one creature it can see",
-			"    \twithin 30 ft of it. The next ability check, attack roll, or saving throw the target",
-			"    \tmakes in the next hour has Advantage.",
-			"  2\t***Burst of Speed (Recharge 6)***. The animal can take the Dash action as a Bonus Action.",
-			"  3\t***Camouflage***. The animal has Advantage on Dexterity (Stealth) checks it makes while",
-			"    \toutdoors.",
-			"  4\t***Lie Detector***. The animal knows when a creature within 15 ft of it tells a lie.",
-			"  5\t***Fey Ancestry***. The animal has Advantage on saving throws against being Charmed or",
-			"    \tFrightened, and magic can't put it to sleep.",
-			"  6\t***Fey Step (1/Day)***. The animal, along with anything it is wearing or carrying,",
-			"    \tteleports up to 30 ft to an unoccupied space it can see.",
-			"  7\t***Quickness (Recharge 6)***. The animal can take the Dodge action as a Bonus Action.",
-			"  8\t***Shrouded Step***. The animal can't be tracked except by magical means, and it leaves",
-			"    \tbehind no tracks or other traces of its passage.",
-		].join("\n"),
-		joinString: "\n",
+			[
+				[" d8",  "Trait"],
+				["  1",  "***Bestow Luck (1/Day)***. As a Bonus Action, the animal chooses one creature it can see"],
+				["    ", "within 30 ft of it. The next ability check, attack roll, or saving throw the target"],
+				["    ", "makes in the next hour has Advantage."],
+				["  2",  "***Burst of Speed (Recharge 6)***. The animal can take the Dash action as a Bonus Action."],
+				["  3",  "***Camouflage***. The animal has Advantage on Dexterity (Stealth) checks it makes while"],
+				["    ", "outdoors."],
+				["  4",  "***Lie Detector***. The animal knows when a creature within 15 ft of it tells a lie."],
+				["  5",  "***Fey Ancestry***. The animal has Advantage on saving throws against being Charmed or"],
+				["    ", "Frightened, and magic can't put it to sleep."],
+				["  6",  "***Fey Step (1/Day)***. The animal, along with anything it is wearing or carrying,"],
+				["    ", "teleports up to 30 ft to an unoccupied space it can see."],
+				["  7",  "***Quickness (Recharge 6)***. The animal can take the Dodge action as a Bonus Action."],
+				["  8",  "***Shrouded Step***. The animal can't be tracked except by magical means, and it leaves"],
+				["    ", "behind no tracks or other traces of its passage."],
+			],
+		], "\n"),
+		joinString: "",
 	}],
 };
 CreatureList["valenar hound"] = { // contributed by Nod_Hero
@@ -23605,14 +23607,14 @@ RaceList["satyr"] = { // includes contributions by BraabHimself
 		damage: [1, 4, "bludgeoning"],
 		selectNow: true,
 	}],
-	toolProfs: [["Musical Instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	age: " mature and age at about the same rate as humans",
 	height: " range from just under 5 feet to about 6 feet in height, with generally slender builds (4'8\" + 2d8\")",
 	weight: " weigh around 145 lbs (100 + 2d8 \xD7 2d4 lb)",
 	heightMetric: " range from just under 1,5 metres to about 1,8 metres in height, with generally slender builds (145 + 5d8 cm)",
 	weightMetric: " weigh around 66 kg (45 + 5d8 \xD7 4d4 / 10 kg)",
 	skills: ["Performance", "Persuasion"],
-	toolProfs: [["Musical Instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	trait: [
 		"**Satyr**",
 		"##\u25C6 Fey##. My creature type is Fey, rather than Humanoid.",
@@ -27454,7 +27456,7 @@ FeatsList["artificer initiate"] = {
 		level: [1, 1],
 		firstCol: "oncelr+markedbox",
 	}],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 };
 FeatsList["eldritch adept"] = {
 	name: "Eldritch Adept",
@@ -27726,7 +27728,7 @@ SpellsList["tasha's otherworldly guise"] = {
 var TCoE_magicTattoosDescription = [
 	"***Tattoo Attunement***. To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.",
 	"If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.",
-	"***Magic Tattoos*** (TCoE 118)",
+	"\n***Magic Tattoos*** (TCoE 118)",
 	"Blending magic and artistry with ink and needles, magic tattoos imbue their bearers with wondrous abilities. Magic tattoos are initially bound to magic needles, which transfer their magic to a creature.",
 	"Once inscribed on a creature's body, damage or injury doesn't impair the tattoo's function, even if the tattoo is defaced. When applying a magic tattoo, a creature can customize the tattoo's appearance. A magic tattoo can look like a brand, scarification, a birthmark, patterns of scale, or any other cosmetic alteration.",
 	"The rarer a magic tattoo is, the more space it typically occupies on a creature's skin. The table below offers guidelines for how large a given tattoo is.",
@@ -28025,14 +28027,14 @@ MagicItemsList["spellwrought tattoo"] = {
 		"Produced by a special needle, this magic tattoo contains a single spell of up to 5th level, wrought on your skin by a magic needle. To use the tattoo, you must hold the needle against your skin and speak the command word. The needle turns into ink that becomes the tattoo, which appears on the skin in whatever design you like. Once the tattoo is there, you can cast its spell, requiring no material components. The tattoo glows faintly while you cast the spell and for the spell's duration. Once the spell ends, the tattoo vanishes from your skin.",
 		"The level of the spell in the tattoo determines the spell's saving throw DC, attack bonus, spellcasting ability modifier, and the tattoo's rarity, as shown in the table below.",
 		[
-			[" Spell", "", "     Spellcasting", "Save", "Attack"],
-			" **Level**\t**Rarity**\t     **Ability Mod.**\t **DC**\t**Bonus**",
-			["Cantrip", "Common", "", "+3", " 13", "  +5"],
-			["  1st", "Common", "", "+3", " 13", "  +5"],
-			["  2nd", "Uncommon", "+3", " 13", "  +5"],
-			["  3rd", "Uncommon", "+4", " 15", "  +7"],
-			["  4th", "Rare", "", "+4", " 15", "  +7"],
-			["  5th", "Rare", "", "+5", " 17", "  +9"],
+			[" Spell",     "",           "     Spellcasting",     "Save",    "Attack"],
+			[" **Level**", "**Rarity**", "     **Ability Mod.**", " **DC**", "**Bonus**"],
+			["Cantrip",    "Common",     "", "+3",                " 13",     "  +5"],
+			["  1st",      "Common",     "", "+3",                " 13",     "  +5"],
+			["  2nd",      "Uncommon",       "+3",                " 13",     "  +5"],
+			["  3rd",      "Uncommon",       "+4",                " 15",     "  +7"],
+			["  4th",      "Rare",       "", "+4",                " 15",     "  +7"],
+			["  5th",      "Rare",       "", "+5",                " 17",     "  +9"],
 		],
 	].concat(TCoE_magicTattoosDescription.slice(2)),
 	allowDuplicates: true,
@@ -29587,7 +29589,7 @@ BackgroundList["feylost"] = {
 	name: "Feylost",
 	source: [["WBtW", 9]],
 	skills: ["Deception", "Survival"],
-	toolProfs: [["Musical Instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	languageProfs: [["Elvish, Gnomish, Goblin, or Sylvan", 1]],
 	gold: 8,
 	equipleft: [
@@ -32064,7 +32066,7 @@ BackgroundList["prismari student"] = {
 	source: [["SCC", 32]],
 	skills: ["Acrobatics", "Performance"],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools or Musical Instrument", 1]],
+	toolProfs: [["An Artisan's Tools or Musical Instrument", 1]],
 	gold: 10,
 	equipleft: [
 		["Black ink, 1 ounce bottle of", 1, ""],
@@ -32108,7 +32110,7 @@ BackgroundList["quandrix student"] = {
 	source: [["SCC", 33]],
 	skills: ["Arcana", "Nature"],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	gold: 15,
 	equipleft: [
 		["Black ink, 1 ounce bottle of", 1, ""],
@@ -36268,7 +36270,7 @@ BackgroundList["rune carver"] = {
 	source: [["GotG", 14]],
 	skills: ["History", "Perception"],
 	gold: 10,
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: ["Giant"],
 	equipleft: [
 		["Set of artisan's tools", "", ""],
@@ -39194,7 +39196,7 @@ BackgroundList["rewarded"] = {
 	skills: ["Insight", "Persuasion"],
 	gold: 18,
 	languageProfs: [1],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	equipleft: [
 		["Paper, sheets of", "", 5],
 		["Ink, 1 ounce bottle of", 1, ""],
@@ -39244,7 +39246,7 @@ BackgroundList["ruined"] = {
 	skills: ["Stealth", "Survival"],
 	gold: 13,
 	languageProfs: [1],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	equipleft: [
 		["Cracked hourglass", "", 1],
 		["Rusty manacles", "", 6],

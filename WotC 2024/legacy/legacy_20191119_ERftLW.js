@@ -1,5 +1,5 @@
 var iFileName = "legacy_20191119_ERftLW.js";
-RequiredSheetVersion("24.2.0");
+RequiredSheetVersion("24.2.1");
 // This file adds the content from Eberron: Rising from the Last War to MPMB's Character Record Sheet that has not (yet) been replaced in any rulebook for the 5.5e (2024) rules
 
 // Define the source
@@ -485,7 +485,7 @@ AddSubRace("human", "mark of making", {
 	source: [["E:RLW", 45]],
 	size: 3,
 	languageProfs: ["Common", 1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	skillstxt: null, // no Skillful
 	featsAdd: null, // no Versatile
 	trait: [
@@ -1466,12 +1466,12 @@ MagicItemsList["living gloves"] = {
 	"proficiency and expertise with chosen artisan's tools": {
 		name: "Living Gloves [Artisan's Tools]",
 		description: "These symbiotic gloves made of thin chitin and sinew bond with my skin once I attune to them. Removing them requires ending a curse, I can't do so or end the attunement voluntarily. They give me proficiency and Expertise with a set of artisan's tools of my choice (chosen when I attune to them).",
-		toolProfs: [["Artisan's Tools", 1]],
+		toolProfs: [["An Artisan's Tools", 1]],
 	},
 	"proficiency and expertise with chosen musical instrument": {
 		name: "Living Gloves [Musical Instrument]",
 		description: "These symbiotic gloves made of thin chitin and sinew bond with my skin once I attune to them. Removing them requires ending a curse, I can't do so or end the attunement voluntarily. They give me proficiency and Expertise with a musical instrument of my choice (chosen when I attune to them).",
-		toolProfs: [["Musical Instrument", 1]],
+		toolProfs: [["A Musical Instrument", 1]],
 	},
 }
 MagicItemsList["orb of shielding"] = {
@@ -1758,25 +1758,27 @@ CreatureList["valenar hawk"] = { // contributed by Nod_Hero
 	}],
 	notes: [{
 		name: "[Variant] Ancestral Traits (E:RLW 313)",
-		description: [
+		description: desc([
 			"Each Valenar animal can be customized with an ancestral gift, a supernatural trait granted by its ancestral spirit. Choose a trait or roll on the table below for each Valenar animal.",
-			" **d8**\t**Trait**",
-			"  1\t***Bestow Luck (1/Day)***. As a Bonus Action, the animal chooses one creature it can see",
-			"    \twithin 30 ft of it. The next ability check, attack roll, or saving throw the target",
-			"    \tmakes in the next hour has Advantage.",
-			"  2\t***Burst of Speed (Recharge 6)***. The animal can take the Dash action as a Bonus Action.",
-			"  3\t***Camouflage***. The animal has Advantage on Dexterity (Stealth) checks it makes while",
-			"    \toutdoors.",
-			"  4\t***Lie Detector***. The animal knows when a creature within 15 ft of it tells a lie.",
-			"  5\t***Fey Ancestry***. The animal has Advantage on saving throws against being Charmed or",
-			"    \tFrightened, and magic can't put it to sleep.",
-			"  6\t***Fey Step (1/Day)***. The animal, along with anything it is wearing or carrying,",
-			"    \tteleports up to 30 ft to an unoccupied space it can see.",
-			"  7\t***Quickness (Recharge 6)***. The animal can take the Dodge action as a Bonus Action.",
-			"  8\t***Shrouded Step***. The animal can't be tracked except by magical means, and it leaves",
-			"    \tbehind no tracks or other traces of its passage.",
-		].join("\n"),
-		joinString: "\n",
+			[
+				[" d8",  "Trait"],
+				["  1",  "***Bestow Luck (1/Day)***. As a Bonus Action, the animal chooses one creature it can see"],
+				["    ", "within 30 ft of it. The next ability check, attack roll, or saving throw the target"],
+				["    ", "makes in the next hour has Advantage."],
+				["  2",  "***Burst of Speed (Recharge 6)***. The animal can take the Dash action as a Bonus Action."],
+				["  3",  "***Camouflage***. The animal has Advantage on Dexterity (Stealth) checks it makes while"],
+				["    ", "outdoors."],
+				["  4",  "***Lie Detector***. The animal knows when a creature within 15 ft of it tells a lie."],
+				["  5",  "***Fey Ancestry***. The animal has Advantage on saving throws against being Charmed or"],
+				["    ", "Frightened, and magic can't put it to sleep."],
+				["  6",  "***Fey Step (1/Day)***. The animal, along with anything it is wearing or carrying,"],
+				["    ", "teleports up to 30 ft to an unoccupied space it can see."],
+				["  7",  "***Quickness (Recharge 6)***. The animal can take the Dodge action as a Bonus Action."],
+				["  8",  "***Shrouded Step***. The animal can't be tracked except by magical means, and it leaves"],
+				["    ", "behind no tracks or other traces of its passage."],
+			],
+		], "\n"),
+		joinString: "",
 	}],
 };
 CreatureList["valenar hound"] = { // contributed by Nod_Hero

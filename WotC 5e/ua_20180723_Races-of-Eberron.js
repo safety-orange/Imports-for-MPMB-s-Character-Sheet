@@ -99,7 +99,7 @@ RaceList["beasthide shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 1, 2, 0, 0, 0],
 	trait: [
@@ -144,7 +144,7 @@ RaceList["longtooth shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [2, 1, 0, 0, 0, 0],
 	trait: [
@@ -181,7 +181,7 @@ RaceList["swiftstride shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 2, 0, 0, 0, 1],
 	trait: [
@@ -219,7 +219,7 @@ RaceList["wildhunt shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 1, 0, 0, 2, 0],
 	trait: [

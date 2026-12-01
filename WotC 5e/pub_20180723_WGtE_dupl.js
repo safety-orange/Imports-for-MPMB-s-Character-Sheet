@@ -100,7 +100,7 @@ if (!SourceList["UA:RoE"]) {
 		age: " reach young adulthood at age 10 and rarely live over 70",
 		height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 		weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-		heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+		heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 		weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 		scores: [0, 1, 2, 0, 0, 0],
 		trait: [
@@ -145,7 +145,7 @@ if (!SourceList["UA:RoE"]) {
 		age: " reach young adulthood at age 10 and rarely live over 70",
 		height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 		weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-		heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+		heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 		weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 		scores: [2, 1, 0, 0, 0, 0],
 		trait: [
@@ -182,7 +182,7 @@ if (!SourceList["UA:RoE"]) {
 		age: " reach young adulthood at age 10 and rarely live over 70",
 		height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 		weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-		heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+		heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 		weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 		scores: [0, 2, 0, 0, 0, 1],
 		trait: [
@@ -220,7 +220,7 @@ if (!SourceList["UA:RoE"]) {
 		age: " reach young adulthood at age 10 and rarely live over 70",
 		height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 		weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-		heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+		heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 		weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 		scores: [0, 1, 0, 0, 2, 0],
 		trait: [
@@ -670,7 +670,7 @@ if (!BackgroundList["house agent"]) {
 			"I'm working for a hidden faction in my house that gives me secret assignments.",
 		],
 		extra: [
-			"Select an House Agent Role",
+			"Select a House Agent Role",
 			"Acquisition",
 			"Investigation",
 			"Research \u0026 Development",
@@ -687,7 +687,7 @@ if (!BackgroundList["house agent"]) {
 		name: "Agent of House Deneith",
 		source: [["E:RLW", 53], ["WGtE", 94]],
 		equipleft: [["Signet ring of house Deneith", "", ""]],
-		toolProfs: [["Gaming set", 1], "Vehicles (land)"],
+		toolProfs: [["A Gaming Set", 1], "Vehicles (land)"],
 	});
 	AddBackgroundVariant("house agent", "ghallanda", {
 		regExpSearch: /^(?=.*agent)(?=.*house)(?=.*ghallanda).*$/i,
@@ -729,14 +729,14 @@ if (!BackgroundList["house agent"]) {
 		name: "Agent of House Orien",
 		source: [["E:RLW", 53], ["WGtE", 94]],
 		equipleft: [["Signet ring of house Orien", "", ""]],
-		toolProfs: [["Gaming set", 1], "Vehicles (land)"],
+		toolProfs: [["A Gaming Set", 1], "Vehicles (land)"],
 	});
 	AddBackgroundVariant("house agent", "phiarlan", {
 		regExpSearch: /^(?=.*agent)(?=.*house)(?=.*phiarlan).*$/i,
 		name: "Agent of House Phiarlan",
 		source: [["E:RLW", 53], ["WGtE", 94]],
 		equipleft: [["Signet ring of house Phiarlan", "", ""]],
-		toolProfs: ["Disguise kit", ["Musical instrument", 1]],
+		toolProfs: ["Disguise kit", ["A Musical Instrument", 1]],
 	});
 	AddBackgroundVariant("house agent", "sivis", {
 		regExpSearch: /^(?=.*agent)(?=.*house)(?=.*sivis).*$/i,
@@ -750,14 +750,14 @@ if (!BackgroundList["house agent"]) {
 		name: "Agent of House Tharashk",
 		source: [["E:RLW", 53], ["WGtE", 94]],
 		equipleft: [["Signet ring of house Tharashk", "", ""]],
-		toolProfs: [["Gaming set", 1], ["Thieves' tools", "Dex"]],
+		toolProfs: [["A Gaming Set", 1], ["Thieves' tools", "Dex"]],
 	});
 	AddBackgroundVariant("house agent", "thuranni", {
 		regExpSearch: /^(?=.*agent)(?=.*house)(?=.*thuranni).*$/i,
 		name: "Agent of House Thuranni",
 		source: [["E:RLW", 53], ["WGtE", 94]],
 		equipleft: [["Signet ring of house Thuranni", "", ""]],
-		toolProfs: [["Musical instrument", 1], "Poisoner's kit"],
+		toolProfs: [["A Musical Instrument", 1], "Poisoner's kit"],
 	});
 	AddBackgroundVariant("house agent", "vadalis", {
 		regExpSearch: /^(?=.*agent)(?=.*house)(?=.*vadalis).*$/i,
@@ -1056,7 +1056,7 @@ if (!SourceList["UA:D"]) {
 			walk: { spd: 30, enc: 20 },
 		},
 		languageProfs: ["Common", 1],
-		toolProfs: [["Artisan's tools", 1]],
+		toolProfs: [["An Artisan's Tools", 1]],
 		age: " reach adulthood in their late teens and live less than 100 years",
 		height: " range from barely 5 to well over 6 feet tall (4'8\" + 2d10\")",
 		weight: " weigh around 165 lb (110 + 2d10 \xD7 2d4 lb)",
@@ -1253,7 +1253,7 @@ if (!SourceList["UA:D"]) {
 		regExpSearch: /musical instrument/i,
 		source: [["WGtE", 105], ["UA:D", 6]],
 		skillstxt: "",
-		toolProfs: [["Musical instrument", 1]],
+		toolProfs: [["A Musical Instrument", 1]],
 	});
 	RaceList["dragonmark storm half-elf-ua"] = {
 		regExpSearch: /^((?=.*mark)(?=.*storm)|(?=.*house)(?=.*lyrandar)).*$/i,

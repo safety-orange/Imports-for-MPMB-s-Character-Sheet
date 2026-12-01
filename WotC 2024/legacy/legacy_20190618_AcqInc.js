@@ -85,7 +85,7 @@ BackgroundList["failed merchant"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Supply Chain",
 	trait: [
 		"I didn't have the cutthroat attitude necessary to succeed. I won't make that mistake again.",
@@ -142,7 +142,7 @@ BackgroundList["gambler"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Gaming Set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	feature: "Never Tell Me the Odds",
 	trait: [
 		"I plan for every contingency. Leave nothing to chance!",
@@ -198,7 +198,7 @@ BackgroundList["plaintiff"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Legalese",
 	trait: [
 		"I can't believe I have a chance to join Acquisitions Incorporated! The fun I'm going to have!",
@@ -255,7 +255,7 @@ BackgroundList["rival intern"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [1],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Inside Informant",
 	trait: [
 		"My previous employer didn't respect me, and now I'll do whatever I can to gain respect.",

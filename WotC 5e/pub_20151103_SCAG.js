@@ -877,7 +877,7 @@ AddSubClass("rogue", "mastermind", {
 				"I can mimic speech patterns and accents if I've heard them for at least 1 minute",
 			]),
 			languageProfs: [2],
-			toolProfs: ["Disguise kit", "Forgery kit", ["Gaming set", 1]],
+			toolProfs: ["Disguise kit", "Forgery kit", ["A Gaming Set", 1]],
 		},
 		"subclassfeature3.1": {
 			name: "Master of Tactics",
@@ -1306,7 +1306,7 @@ BackgroundList["far traveler"] = {
 		"Sightseer",
 		"Wanderer",
 	],
-	toolProfs: [["Gaming set or musical instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "modest",
 };
@@ -1460,7 +1460,7 @@ AddBackgroundVariant("folk hero", "inheritor", {
 		"Written story, song, poem, or secret",
 		"Tattoo or other body marking",
 	],
-	toolProfs: [["Gaming set or musical instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 });
@@ -1477,7 +1477,7 @@ AddBackgroundVariant("soldier", "knight of the order", {
 	],
 	feature: "Knightly Regard",
 	extra: ["Name your Knightly Order"],
-	toolProfs: [["Gaming set or musical instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "comfortable",
 });
@@ -1509,7 +1509,7 @@ AddBackgroundVariant("criminal", "urban bounty hunter", {
 	],
 	feature: "Ear to the Ground",
 	extra: null,
-	toolProfs: [["Gaming set, instrument, or thieves' tools", 2]],
+	toolProfs: [["A Gaming Set, instrument, or thieves' tools", 2]],
 	lifestyle: "poor",
 });
 AddBackgroundVariant("outlander", "uthgardt tribe member", {
@@ -1524,7 +1524,7 @@ AddBackgroundVariant("outlander", "uthgardt tribe member", {
 	],
 	feature: "Uthgardt Heritage",
 	extra: null,
-	toolProfs: [["Artisan's tools or musical instrument", 1]],
+	toolProfs: [["An Artisan's Tools or musical instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "poor",
 });
@@ -1543,7 +1543,7 @@ AddBackgroundVariant("noble", "waterdhavian noble", {
 		["Purse (with coins)", "", 1],
 	],
 	feature: "Kept in Style",
-	toolProfs: [["Gaming set or musical instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 });

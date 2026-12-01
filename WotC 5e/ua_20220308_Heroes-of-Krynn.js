@@ -236,7 +236,7 @@ BackgroundList["knight of solamnia-ua"] = {
 	source: [["UA:HoK", 3]],
 	skills: ["Athletics", "Survival"],
 	gold: 10,
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	languageProfs: [1],
 	equipleft: [
 		["Insignia of rank", "", ""],

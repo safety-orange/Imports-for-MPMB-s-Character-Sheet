@@ -154,7 +154,7 @@ RaceList["kaladesh dwarf"] = { // Includes contributions by SoilentBrad
 	vision: [["Darkvision", 60]],
 	savetxt: { adv_vs: ["poison"] },
 	dmgres: ["Poison"],
-	toolProfs: [["Artisan's tools", 2]],
+	toolProfs: [["An Artisan's Tools", 2]],
 	age: " are considered young until they are 50 and live about 350 years",
 	height: " stand between 4 and 5 feet tall (3'8\" + 2d4\")",
 	weight: " weigh around 150 lb (115 + 2d4 \xD7 2d6 lb)",

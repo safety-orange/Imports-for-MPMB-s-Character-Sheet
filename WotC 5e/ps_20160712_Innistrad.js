@@ -173,7 +173,7 @@ BackgroundList["inquisitor"] = {
 		"I might have made a promise to a demon that I can't keep.",
 		"I'll do whatever grim task must be done, for my soul is already lost.",
 	],
-	toolProfs: [["Artisan's tools", 1], ["Thieves' tools", "Dex"]],
+	toolProfs: [["An Artisan's Tools", 1], ["Thieves' tools", "Dex"]],
 	variant: [],
 };
 BackgroundFeatureList["legal authority"] = {

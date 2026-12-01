@@ -1281,7 +1281,7 @@ RaceList["multiverse satyr"] = {
 		damage: [1, 6, "bludgeoning"],
 		selectNow: true,
 	}],
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	scoresGeneric: true,
 	skills: ["Performance", "Persuasion"],
 	trait: [

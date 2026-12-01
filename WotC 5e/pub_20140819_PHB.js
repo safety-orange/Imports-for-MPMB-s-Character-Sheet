@@ -1021,8 +1021,8 @@ AddSubClass("fighter", "battle master", {
 			name: "Student of War",
 			source: [["P", 73]],
 			minlevel: 3,
-			description: desc("I have proficiency with one artisan's tool set of my choice"),
-			toolProfs: [["Artisan's tools", 1]],
+			description: desc("I have proficiency with one set of artisan's tools of my choice"),
+			toolProfs: [["An Artisan's Tools", 1]],
 		},
 		"subclassfeature7": {
 			name: "Know Your Enemy",
@@ -2775,7 +2775,7 @@ BackgroundList["criminal"] = {
 		"Smuggler",
 		"Spy",
 	],
-	toolProfs: [["Gaming set", 1], ["Thieves' tools", "Dex"]],
+	toolProfs: [["A Gaming Set", 1], ["Thieves' tools", "Dex"]],
 	lifestyle: "poor",
 };
 BackgroundList["entertainer"] = {
@@ -2850,7 +2850,7 @@ BackgroundList["entertainer"] = {
 		"Storyteller",
 		"Tumbler",
 	],
-	toolProfs: ["Disguise kit", ["Musical instrument", 1]],
+	toolProfs: ["Disguise kit", ["A Musical Instrument", 1]],
 	lifestyle: "modest",
 };
 BackgroundList["folk hero"] = {
@@ -2928,7 +2928,7 @@ BackgroundList["folk hero"] = {
 		"A magical creature gave me a blessing or insight",
 		"I rose to leadership in a lord's army",
 	],
-	toolProfs: [["Artisan's tools", 1], "Vehicles (land)"],
+	toolProfs: [["An Artisan's Tools", 1], "Vehicles (land)"],
 	lifestyle: "modest",
 };
 BackgroundList["guild artisan"] = {
@@ -3015,7 +3015,7 @@ BackgroundList["guild artisan"] = {
 		"Weavers and dyers",
 		"Woodcarvers, coopers, and bowyers",
 	],
-	toolProfs: [["Artisan's tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: [1],
 	lifestyle: "comfortable",
 };
@@ -3156,7 +3156,7 @@ BackgroundList["noble"] = {
 		"In fact, the world does revolve around me.",
 		"By my words and actions, I often bring shame to my family.",
 	],
-	toolProfs: [["Gaming set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 };
@@ -3232,7 +3232,7 @@ BackgroundList["outlander"] = {
 		"Hunter-gatherer",
 		"Tribal marauder",
 	],
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "poor",
 };
@@ -3447,7 +3447,7 @@ BackgroundList["soldier"] = {
 		"Standard-bearer",
 		"Support staff",
 	],
-	toolProfs: [["Gaming set", 1], "Vehicles (land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (land)"],
 	lifestyle: "modest",
 };
 BackgroundList["urchin"] = {

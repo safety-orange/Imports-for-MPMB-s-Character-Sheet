@@ -660,7 +660,7 @@ BackgroundList["boros legionnaire"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Celestial, Draconic, Goblin, or Minotaur", 1]],
-	toolProfs: [["Gaming set", 1]],
+	toolProfs: [["A Gaming Set", 1]],
 	feature: "Legion Station",
 	trait: [
 		"I approach every task with the same high degree of military precision.",
@@ -967,7 +967,7 @@ BackgroundList["izzet engineer"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Draconic, Goblin, or Vedalken", 1]],
-	toolProfs: [["Artisan's tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	feature: "Urban Infrastructure",
 	trait: [
 		"I have a hard time staying focused on ... oh, and my brain tends to jump from one ... did I mention focus?",
@@ -1109,7 +1109,7 @@ BackgroundList["rakdos cultist"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Abyssal or Giant", 1]],
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	feature: "Fearsome Reputation",
 	trait: [
 		"I revel in mayhem, the more destructive the better.",
@@ -1190,7 +1190,7 @@ BackgroundList["selesnya initiate"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	languageProfs: [["Elvish, Loxodon, or Sylvan", 1]],
-	toolProfs: [["Artisan's tools or musical instrument", 1]],
+	toolProfs: [["An Artisan's Tools or Musical Instrument", 1]],
 	feature: "Conclave's Shelter",
 	trait: [
 		"I never raise my voice or lose my temper.",

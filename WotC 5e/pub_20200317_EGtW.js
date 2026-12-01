@@ -1575,7 +1575,7 @@ BackgroundList["grinner"] = {
 	name: "Grinner",
 	source: [["W", 200]],
 	skills: ["Deception", "Performance"],
-	toolProfs: [["Thieves' tools", "Dex"], ["Musical instrument", 1]],
+	toolProfs: [["Thieves' tools", "Dex"], ["A Musical Instrument", 1]],
 	gold: 15,
 	equipleft: [
 		["Disguise kit", "", 3],

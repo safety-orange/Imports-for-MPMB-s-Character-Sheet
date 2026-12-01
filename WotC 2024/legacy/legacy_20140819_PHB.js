@@ -16,7 +16,7 @@ SourceList["P"] = {
 // Races
 RaceList["half-elf"] = {
 	regExpSearch: /^(?=.*half)(?=.*(elf|elv|drow|silvanesti|qualinesti|grugach|kagonesti)).*$/i,
-	name: "Half-Elf",
+	name: "Half-Elf ", // trailing space is intentional so that if included, this is selected over EFA-Khoravar because its name is longer
 	source: [["SRD", 6], ["P", 39]],
 	plural: "Half-elves",
 	size: 3,

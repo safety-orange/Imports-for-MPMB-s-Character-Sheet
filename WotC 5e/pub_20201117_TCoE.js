@@ -190,21 +190,19 @@ if (!SourceList["E:RLW"] || !ClassList.artificer) {
 				calcChanges: {
 					spellAdd: [
 						function (spellKey, spellObj, spName) {
-							if (!spellObj.psionic && spName == "artificer" && spellObj.compMaterial === SpellsList[spellKey].compMaterial) {
-								var extraFocus = classes.known.artificer.subclass.indexOf("artillerist") !== -1 && classes.known.artificer.level > 4 ? "my arcane firearm, " : classes.known.artificer.subclass.indexOf("armorer") !== -1 && classes.known.artificer.level > 2 ? "my arcane armor, " : "";
-								spellObj.compMaterial = (spellObj.compMaterial ? spellObj.compMaterial + ".\n\nAlso a" : "A") + "lways requires my artificer spellcasting focus: thieves' tools, any set of artisan's tools I'm proficient with, " + extraFocus + "or an item infused by me.";
-								if (GetFeatureChoice("classes", "artificer", "spellcasting", true).indexOf("don't change component column on spell sheet") != -1) {
-									// do nothing if set to do so
-								} else if (!spellObj.components) {
-									spellObj.components = "M\u0192";
-								} else if (spellObj.components.indexOf("M") == -1) {
-									spellObj.components += ",M\u0192";
-								} else if ((/M([^\u0192\u2020]|$)/).test(spellObj.components)) {
-									spellObj.components = spellObj.components.replace("M", "M\u0192");
-								}
-								return true;
+							if (spellObj.psionic || spName !== "artificer" || spellObj.compMaterial !== SpellsList[spellKey].compMaterial || !classes.known.artificer) return;
+							var extraFocus = classes.known.artificer.subclass.indexOf("artillerist") !== -1 && classes.known.artificer.level > 4 ? "my arcane firearm, " : classes.known.artificer.subclass.indexOf("armorer") !== -1 && classes.known.artificer.level > 2 ? "my arcane armor, " : "";
+							spellObj.compMaterial = (spellObj.compMaterial ? spellObj.compMaterial + ".\n\nAlso a" : "A") + "lways requires my artificer spellcasting focus: thieves' tools, any set of artisan's tools I'm proficient with, " + extraFocus + "or an item infused by me.";
+							if (GetFeatureChoice("classes", "artificer", "spellcasting", true).indexOf("don't change component column on spell sheet") != -1) {
+								// do nothing if set to do so
+							} else if (!spellObj.components) {
+								spellObj.components = "M\u0192";
+							} else if (spellObj.components.indexOf("M") == -1) {
+								spellObj.components += ",M\u0192";
+							} else if (/M([^\u0192\u2020]|$)/.test(spellObj.components)) {
+								spellObj.components = spellObj.components.replace("M", "M\u0192");
 							}
-							return false;
+							return true;
 						},
 						"My artificer spells always require me to use a spellcasting focus: thieves' tools, artisan's tools I'm proficient with, or an item infused by me.",
 					],
@@ -6022,7 +6020,7 @@ FeatsList["artificer initiate"] = {
 		level: [1, 1],
 		firstCol: "oncelr+markedbox",
 	}],
-	toolProfs: [ ["Artisan's tools", 1] ],
+	toolProfs: [ ["An Artisan's Tools", 1] ],
 };
 FeatsList["chef"] = {
 	name: "Chef",
@@ -6923,7 +6921,7 @@ SpellsList["tasha's otherworldly guise"] = {
 var TCoE_magicTattoosDescription = [
 	"***Tattoo Attunement***. To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.",
 	"If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.",
-	"***Magic Tattoos*** (TCoE 118)",
+	"\n***Magic Tattoos*** (TCoE 118)",
 	"Blending magic and artistry with ink and needles, magic tattoos imbue their bearers with wondrous abilities. Magic tattoos are initially bound to magic needles, which transfer their magic to a creature.",
 	"Once inscribed on a creature's body, damage or injury doesn't impair the tattoo's function, even if the tattoo is defaced. When applying a magic tattoo, a creature can customize the tattoo's appearance. A magic tattoo can look like a brand, scarification, a birthmark, patterns of scale, or any other cosmetic alteration.",
 	"The rarer a magic tattoo is, the more space it typically occupies on a creature's skin. The table below offers guidelines for how large a given tattoo is.",
@@ -7222,14 +7220,14 @@ MagicItemsList["spellwrought tattoo"] = {
 		"Produced by a special needle, this magic tattoo contains a single spell of up to 5th level, wrought on your skin by a magic needle. To use the tattoo, you must hold the needle against your skin and speak the command word. The needle turns into ink that becomes the tattoo, which appears on the skin in whatever design you like. Once the tattoo is there, you can cast its spell, requiring no material components. The tattoo glows faintly while you cast the spell and for the spell's duration. Once the spell ends, the tattoo vanishes from your skin.",
 		"The level of the spell in the tattoo determines the spell's saving throw DC, attack bonus, spellcasting ability modifier, and the tattoo's rarity, as shown in the table below.",
 		[
-			[" Spell", "", "     Spellcasting", "Save", "Attack"],
-			" **Level**\t**Rarity**\t     **Ability Mod.**\t **DC**\t**Bonus**",
-			["Cantrip", "Common", "", "+3", " 13", "  +5"],
-			["  1st", "Common", "", "+3", " 13", "  +5"],
-			["  2nd", "Uncommon", "+3", " 13", "  +5"],
-			["  3rd", "Uncommon", "+4", " 15", "  +7"],
-			["  4th", "Rare", "", "+4", " 15", "  +7"],
-			["  5th", "Rare", "", "+5", " 17", "  +9"],
+			[" Spell",     "",           "     Spellcasting",     "Save",    "Attack"],
+			[" **Level**", "**Rarity**", "     **Ability Mod.**", " **DC**", "**Bonus**"],
+			["Cantrip",    "Common",     "", "+3",                " 13",     "  +5"],
+			["  1st",      "Common",     "", "+3",                " 13",     "  +5"],
+			["  2nd",      "Uncommon",       "+3",                " 13",     "  +5"],
+			["  3rd",      "Uncommon",       "+4",                " 15",     "  +7"],
+			["  4th",      "Rare",       "", "+4",                " 15",     "  +7"],
+			["  5th",      "Rare",       "", "+5",                " 17",     "  +9"],
 		],
 	].concat(TCoE_magicTattoosDescription.slice(2)),
 	allowDuplicates: true,

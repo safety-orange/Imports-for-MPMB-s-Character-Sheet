@@ -77,7 +77,7 @@ BackgroundList["initiate"] = {
 		"I have a lasting grudge against one of my crop-mates, and each of us wants to see the other fail.",
 		"I think I've figured out that this world is not what it seems. Something dark is going on here.",
 	],
-	toolProfs: [["Gaming set", 1], "Vehicles (land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (land)"],
 	variant: [],
 };
 BackgroundList["vizier"] = {
@@ -144,7 +144,7 @@ BackgroundList["vizier"] = {
 		"I am terrified of what lies beyond the Gate to the Afterlife.",
 		"I secretly believe the God-Pharaoh's return will not bring blessing to this world.",
 	],
-	toolProfs: [["Artisan's tools", 1], ["Musical instrument", 1]],
+	toolProfs: [["An Artisan's Tools", 1], ["A Musical Instrument", 1]],
 	variant: [],
 };
 BackgroundFeatureList["trials of the five gods"] = {

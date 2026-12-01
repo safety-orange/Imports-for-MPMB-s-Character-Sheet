@@ -1254,7 +1254,7 @@ if (!RaceList["satyr"]) {
 		speed: {
 			walk: { spd: 35, enc: 25 },
 		},
-		toolProfs: [["Musical Instrument", 1]],
+		toolProfs: [["A Musical Instrument", 1]],
 		skills: ["Performance", "Persuasion"],
 	});
 } else // But otherwise make it a subrace

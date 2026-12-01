@@ -1880,7 +1880,7 @@ if (!ClassSubList["rogue-mastermind"] && (!SourceList["S"] || SourceList["S"].ab
 					"I can mimic speech patterns and accents if I've heard them for at least 1 minute",
 				]),
 				languageProfs: [2],
-				toolProfs: ["Disguise kit", "Forgery kit", ["Gaming set", 1]],
+				toolProfs: ["Disguise kit", "Forgery kit", ["A Gaming Set", 1]],
 			},
 			"subclassfeature3.1": {
 				name: "Master of Tactics",

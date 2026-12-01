@@ -1,7 +1,7 @@
-if (sheetVersion < 14002000) { throw "This add-on script was made for a newer version of the sheet (v14.2.0). Please use this required version or a later version (but lower than v15.0.0) and try again.\n\nYou can get the different versions at www.flapkan.com.\n\nFrom v24.0.0 onwards, the sheet uses the 2024 (5.5e) rules, while lower versions use the 5e (2014) rules."; };
-if (sheetVersion >= 15000000) { throw "This add-on script was made for a lower version of the sheet (one before v15.0.0). Please use the required version (v14.2.0) or a later version and try again.\n\nYou can get the different versions at www.flapkan.com.\n\nFrom v24.0.0 onwards, the sheet uses the 2024 (5.5e) rules, while lower versions use the 5e (2014) rules."; };
+if (sheetVersion < 14002001) { throw "This add-on script was made for a newer version of the sheet (v14.2.1). Please use this required version or a later version (but lower than v15.0.0) and try again.\n\nYou can get the different versions at www.flapkan.com.\n\nFrom v24.0.0 onwards, the sheet uses the 2024 (5.5e) rules, while lower versions use the 5e (2014) rules."; };
+if (sheetVersion >= 15000000) { throw "This add-on script was made for a lower version of the sheet (one before v15.0.0). Please use the required version (v14.2.1) or a later version and try again.\n\nYou can get the different versions at www.flapkan.com.\n\nFrom v24.0.0 onwards, the sheet uses the 2024 (5.5e) rules, while lower versions use the 5e (2014) rules."; };
 var iFileName = "all_WotC_5e_unearthed_arcana.js";
-RequiredSheetVersion("14.2.0", "15.0.0");
+RequiredSheetVersion("14.2.1", "15.0.0");
 
 // ua_20150202_Eberron.js
 // This file adds the content from the Unearthed Arcana: Eberron article to MPMB's Character Record Sheet
@@ -87,7 +87,7 @@ RaceList["shifter-ua"] = {
 	age: " reach adulthood at the end of their teens and live around 100 years",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scorestxt: "+1 Dexterity and +1 to other ability score depending on type of shifter",
 	scores: [0, 1, 0, 0, 0, 0],
@@ -14898,7 +14898,7 @@ RaceList["beasthide shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 1, 2, 0, 0, 0],
 	trait: [
@@ -14943,7 +14943,7 @@ RaceList["longtooth shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [2, 1, 0, 0, 0, 0],
 	trait: [
@@ -14980,7 +14980,7 @@ RaceList["swiftstride shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 2, 0, 0, 0, 1],
 	trait: [
@@ -15018,7 +15018,7 @@ RaceList["wildhunt shifter-ua"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 1, 0, 0, 2, 0],
 	trait: [
@@ -15972,7 +15972,7 @@ RaceList["dragonmark making human-ua"] = {
 		walk: { spd: 30, enc: 20 },
 	},
 	languageProfs: ["Common", 1],
-	toolProfs: [["Artisan's tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	age: " reach adulthood in their late teens and live less than 100 years",
 	height: " range from barely 5 to well over 6 feet tall (4'8\" + 2d10\")",
 	weight: " weigh around 165 lb (110 + 2d10 \xD7 2d4 lb)",
@@ -16203,7 +16203,7 @@ AddRacialVariant("dragonmark shadow elf-ua", "musical instrument, ", {
 	regExpSearch: /musical instrument/i,
 	source: [["WGtE", 105], ["UA:D", 6]],
 	skillstxt: "",
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 });
 RaceList["dragonmark storm half-elf-ua"] = {
 	regExpSearch: /^((?=.*mark)(?=.*storm)|(?=.*house)(?=.*lyrandar)).*$/i,
@@ -22992,7 +22992,7 @@ BackgroundList["knight of solamnia-ua"] = {
 	source: [["UA:HoK", 3]],
 	skills: ["Athletics", "Survival"],
 	gold: 10,
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	languageProfs: [1],
 	equipleft: [
 		["Insignia of rank", "", ""],

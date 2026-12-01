@@ -262,7 +262,7 @@ RaceList["dragonmark making human-ua"] = {
 		walk: { spd: 30, enc: 20 },
 	},
 	languageProfs: ["Common", 1],
-	toolProfs: [["Artisan's tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	age: " reach adulthood in their late teens and live less than 100 years",
 	height: " range from barely 5 to well over 6 feet tall (4'8\" + 2d10\")",
 	weight: " weigh around 165 lb (110 + 2d10 \xD7 2d4 lb)",
@@ -493,7 +493,7 @@ AddRacialVariant("dragonmark shadow elf-ua", "musical instrument, ", {
 	regExpSearch: /musical instrument/i,
 	source: [["WGtE", 105], ["UA:D", 6]],
 	skillstxt: "",
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 });
 RaceList["dragonmark storm half-elf-ua"] = {
 	regExpSearch: /^((?=.*mark)(?=.*storm)|(?=.*house)(?=.*lyrandar)).*$/i,

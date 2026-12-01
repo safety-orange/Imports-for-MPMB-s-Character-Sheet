@@ -76,7 +76,7 @@ BackgroundList["cormanthor refugee"] = {
 		"I am a moocher. I am so used to others providing for me that I have come to expect everyone to do it.",
 		"I believe the gods have cursed me, my family, and all of the Cormanthor refugees. We are all doomed, doomed I tell you!",
 	],
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: ["Elvish"],
 	lifestyle: "poor",
 };

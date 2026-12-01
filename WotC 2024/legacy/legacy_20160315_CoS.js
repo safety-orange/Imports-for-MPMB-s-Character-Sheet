@@ -73,7 +73,7 @@ BackgroundList["black fist double agent"] = {
 		"My desire for vengeance often gets me into trouble.",
 		"I am spendthrift, and share my wealth with the patrons of my favorite tavern.",
 	],
-	toolProfs: ["Disguise Kit", ["Artisan's Tools or Gaming Set", 1]],
+	toolProfs: ["Disguise Kit", ["An Artisan's Tools or Gaming Set", 1]],
 	lifestyle: "modest",
 };
 BackgroundList["dragon casualty"] = {
@@ -160,7 +160,7 @@ BackgroundList["iron route bandit"] = {
 	name: "Iron Route Bandit",
 	source: [["AL:CoS", 5]],
 	skills: ["Animal Handling", "Stealth"],
-	toolProfs: [["Gaming Set", 1], "Vehicles (Land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (Land)"],
 	gold: 5,
 	equipleft: [
 		["Backpack, with:", "", 5],
@@ -225,7 +225,7 @@ BackgroundList["phlan insurgent"] = {
 	name: "Phlan Insurgent",
 	source: [["AL:CoS", 6]],
 	skills: ["Stealth", "Survival"],
-	toolProfs: [["Artisan's Tools", 1], "Vehicles (Land)"],
+	toolProfs: [["An Artisan's Tools", 1], "Vehicles (Land)"],
 	gold: 5,
 	equipleft: [
 		["Caltrops", 20, 0.1],
@@ -297,7 +297,7 @@ BackgroundList["stojanow prisoner"] = {
 	name: "Stojanow Prisoner",
 	source: [["AL:CoS", 8]],
 	skills: ["Deception", "Perception"],
-	toolProfs: [["Gaming Set", 1], ["Thieves' Tools", "Dex"]],
+	toolProfs: [["A Gaming Set", 1], ["Thieves' Tools", "Dex"]],
 	gold: 10,
 	equipleft: [
 		["Small knife", "", 0.25],

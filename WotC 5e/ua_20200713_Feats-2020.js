@@ -36,7 +36,7 @@ if (!SourceList["T"]) {
 			level: [1, 1],
 			firstCol: "oncelr+markedbox",
 		}],
-		toolProfs: [ ["Artisan's tools", 1] ],
+		toolProfs: [["An Artisan's Tools", 1]],
 	};
 	FeatsList["chef"] = {
 		name: "Chef",

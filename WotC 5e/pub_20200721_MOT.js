@@ -74,7 +74,7 @@ RaceList["satyr"] = { // includes contributions by BraabHimself
 		damage: [1, 4, "bludgeoning"],
 		selectNow: true,
 	}],
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	age: " mature and age at about the same rate as humans",
 	height: " range from just under 5 feet to about 6 feet in height, with generally slender builds (4'8\" + 2d8\")",
 	weight: " weigh around 145 lbs (100 + 2d8 \xD7 2d4 lb)",
@@ -82,7 +82,7 @@ RaceList["satyr"] = { // includes contributions by BraabHimself
 	weightMetric: " weigh around 66 kg (45 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 1, 0, 0, 0, 2],
 	skills: ["Performance", "Persuasion"],
-	toolProfs: [["Musical instrument", 1]],
+	toolProfs: [["A Musical Instrument", 1]],
 	trait: [
 		"**Satyr** (+1 Dexterity, +2 Charisma)",
 		"##\u25C6 Fey##. My creature type is fey, rather than humanoid.",

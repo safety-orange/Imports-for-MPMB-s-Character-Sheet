@@ -1,5 +1,5 @@
 var iFileName = "pub_20191119_ERftLW.js";
-RequiredSheetVersion("14.2.0", 15);
+RequiredSheetVersion("14.2.1", 15);
 // This file adds the content from Eberron: Rising from the Last War to MPMB's Character Record Sheet
 
 // Define the source
@@ -264,7 +264,7 @@ RaceList["beasthide shifter"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (135 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [1, 0, 2, 0, 0, 0],
 	trait: [
@@ -310,7 +310,7 @@ RaceList["longtooth shifter"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [2, 1, 0, 0, 0, 0],
 	trait: [
@@ -348,7 +348,7 @@ RaceList["swiftstride shifter"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 2, 0, 0, 0, 1],
 	trait: [
@@ -387,7 +387,7 @@ RaceList["wildhunt shifter"] = {
 	age: " reach young adulthood at age 10 and rarely live over 70",
 	height: " range from under 5 to almost 6 feet tall (4'6\" + 2d8\")",
 	weight: " weigh around 135 lb (90 + 2d8 \xD7 2d4 lb)",
-	heightMetric: " range from under 1,5 to 1,8 metres tall (4'6\" + 5d8 cm)",
+	heightMetric: " range from under 1,5 to 1,8 metres tall (137 + 5d8 cm)",
 	weightMetric: " weigh around 65 kg (40 + 5d8 \xD7 4d4 / 10 kg)",
 	scores: [0, 1, 0, 0, 2, 0],
 	trait: [
@@ -839,7 +839,7 @@ RaceList["dragonmark making human"] = {
 		walk: { spd: 30, enc: 20 },
 	},
 	languageProfs: ["Common", 1],
-	toolProfs: [["Artisan's tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	age: " reach adulthood in their late teens and live less than 100 years",
 	height: " range from barely 5 to well over 6 feet tall (4'8\" + 2d10\")",
 	weight: " weigh around 165 lb (110 + 2d10 \xD7 2d4 lb)",
@@ -1386,7 +1386,7 @@ BackgroundList["house agent"] = { // the default is House Cannith
 		"I'm working for a hidden faction in my house that gives me secret assignments.",
 	],
 	extra: [
-		"Select an House Agent Role",
+		"Select a House Agent Role",
 		"Acquisition",
 		"Investigation",
 		"Research \u0026 Development",
@@ -1403,7 +1403,7 @@ AddBackgroundVariant("house agent", "deneith", {
 	name: "Agent of House Deneith",
 	source: [["E:RLW", 53], ["WGtE", 94]],
 	equipleft: [["Signet ring of house Deneith", "", ""]],
-	toolProfs: [["Gaming set", 1], "Vehicles (land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (land)"],
 });
 AddBackgroundVariant("house agent", "ghallanda", {
 	regExpSearch: /^(?=.*agent)(?=.*house)(?=.*ghallanda).*$/i,
@@ -1445,14 +1445,14 @@ AddBackgroundVariant("house agent", "orien", {
 	name: "Agent of House Orien",
 	source: [["E:RLW", 53], ["WGtE", 94]],
 	equipleft: [["Signet ring of house Orien", "", ""]],
-	toolProfs: [["Gaming set", 1], "Vehicles (land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (land)"],
 });
 AddBackgroundVariant("house agent", "phiarlan", {
 	regExpSearch: /^(?=.*agent)(?=.*house)(?=.*phiarlan).*$/i,
 	name: "Agent of House Phiarlan",
 	source: [["E:RLW", 53], ["WGtE", 94]],
 	equipleft: [["Signet ring of house Phiarlan", "", ""]],
-	toolProfs: ["Disguise kit", ["Musical instrument", 1]],
+	toolProfs: ["Disguise kit", ["A Musical Instrument", 1]],
 });
 AddBackgroundVariant("house agent", "sivis", {
 	regExpSearch: /^(?=.*agent)(?=.*house)(?=.*sivis).*$/i,
@@ -1466,14 +1466,14 @@ AddBackgroundVariant("house agent", "tharashk", {
 	name: "Agent of House Tharashk",
 	source: [["E:RLW", 53], ["WGtE", 94]],
 	equipleft: [["Signet ring of house Tharashk", "", ""]],
-	toolProfs: [["Gaming set", 1], ["Thieves' tools", "Dex"]],
+	toolProfs: [["A Gaming Set", 1], ["Thieves' tools", "Dex"]],
 });
 AddBackgroundVariant("house agent", "thuranni", {
 	regExpSearch: /^(?=.*agent)(?=.*house)(?=.*thuranni).*$/i,
 	name: "Agent of House Thuranni",
 	source: [["E:RLW", 53], ["WGtE", 94]],
 	equipleft: [["Signet ring of house Thuranni", "", ""]],
-	toolProfs: [["Musical instrument", 1], "Poisoner's kit"],
+	toolProfs: [["A Musical Instrument", 1], "Poisoner's kit"],
 });
 AddBackgroundVariant("house agent", "vadalis", {
 	regExpSearch: /^(?=.*agent)(?=.*house)(?=.*vadalis).*$/i,
@@ -1579,21 +1579,21 @@ ClassList.artificer = {
 			calcChanges: {
 				spellAdd: [
 					function (spellKey, spellObj, spName) {
-						if (!spellObj.psionic && spName == "artificer" && spellObj.compMaterial === SpellsList[spellKey].compMaterial) {
-							var extraFocus = classes.known.artificer.subclass.indexOf("artillerist") !== -1 && classes.known.artificer.level > 4 ? "my arcane firearm, " : classes.known.artificer.subclass.indexOf("armorer") !== -1 && classes.known.artificer.level > 2 ? "my arcane armor, " : "";
-							spellObj.compMaterial = (spellObj.compMaterial ? spellObj.compMaterial + ".\n\nAlso a" : "A") + "lways requires my artificer spellcasting focus: thieves' tools, any set of artisan's tools I'm proficient with, " + extraFocus + "or an item infused by me.";
-							if (GetFeatureChoice("classes", "artificer", "spellcasting", true).indexOf("don't change component column on spell sheet") != -1) {
-								// do nothing if set to do so
-							} else if (!spellObj.components) {
-								spellObj.components = "M\u0192";
-							} else if (spellObj.components.indexOf("M") == -1) {
-								spellObj.components += ",M\u0192";
-							} else if ((/M([^\u0192\u2020]|$)/).test(spellObj.components)) {
-								spellObj.components = spellObj.components.replace("M", "M\u0192");
-							}
-							return true;
+						if (spellObj.psionic || spName !== "artificer" || spellObj.compMaterial !== SpellsList[spellKey].compMaterial || !classes.known.artificer) return;
+						var artLvl = classes.known.artificer.level;
+						var artSub = classes.known.artificer.subclass;
+						var extraFocus = artSub.indexOf("artillerist") !== -1 && artLvl > 4 ? "my arcane firearm, " : artSub.indexOf("armorer") !== -1 && artLvl > 2 ? "my arcane armor, " : "";
+						spellObj.compMaterial = (spellObj.compMaterial ? spellObj.compMaterial + ".\n\nAlso a" : "A") + "lways requires my artificer spellcasting focus: thieves' tools, any set of artisan's tools I'm proficient with, " + extraFocus + "or an item infused by me.";
+						if (GetFeatureChoice("classes", "artificer", "spellcasting", true).indexOf("don't change component column on spell sheet") != -1) {
+							// do nothing if set to do so
+						} else if (!spellObj.components) {
+							spellObj.components = "M\u0192";
+						} else if (spellObj.components.indexOf("M") == -1) {
+							spellObj.components += ",M\u0192";
+						} else if (/M([^\u0192\u2020]|$)/.test(spellObj.components)) {
+							spellObj.components = spellObj.components.replace("M", "M\u0192");
 						}
-						return false;
+						return true;
 					},
 					"My artificer spells always require me to use a spellcasting focus: thieves' tools, artisan's tools I'm proficient with, or an item infused by me.",
 				],
@@ -3333,12 +3333,12 @@ MagicItemsList["living gloves"] = {
 	"proficiency and expertise with chosen artisan's tools": {
 		name: "Living Gloves [Artisan's Tools]",
 		description: "These symbiotic gloves made of thin chitin and sinew bond with my skin once I attune to them. Removing them requires ending a curse, I can't do so or end the attunement voluntarily. They give me proficiency and expertise with a set of artisan's tools of my choice (chosen when I attune to them).",
-		toolProfs: [["Artisan's tools", 1]],
+		toolProfs: [["An Artisan's Tools", 1]],
 	},
 	"proficiency and expertise with chosen musical instrument": {
 		name: "Living Gloves [Musical Instrument]",
 		description: "These symbiotic gloves made of thin chitin and sinew bond with my skin once I attune to them. Removing them requires ending a curse, I can't do so or end the attunement voluntarily. They give me proficiency and expertise with a musical instrument of my choice (chosen when I attune to them).",
-		toolProfs: [["Musical instrument", 1]],
+		toolProfs: [["A Musical Instrument", 1]],
 	},
 }
 MagicItemsList["orb of shielding"] = {
@@ -3634,25 +3634,27 @@ CreatureList["valenar hawk"] = { // contributed by Nod_Hero
 	}],
 	notes: [{
 		name: "[Variant] Ancestral Traits (E:RLW 313)",
-		description: [
+		description: desc([
 			"Each Valenar animal can be customized with an ancestral gift, a supernatural trait granted by its ancestral spirit. Choose a trait or roll on the table below for each Valenar animal.",
-			" **d8**\t**Trait**",
-			"  1\t***Bestow Luck (1/Day)***. As a bonus action, the animal chooses one creature it can see",
-			"    \twithin 30 ft of it. The next ability check, attack roll, or saving throw the target",
-			"    \tmakes in the next hour has advantage.",
-			"  2\t***Burst of Speed (Recharge 6)***. The animal can take the Dash action as a bonus action.",
-			"  3\t***Camouflage***. The animal has advantage on Dexterity (Stealth) checks it makes while",
-			"    \toutdoors.",
-			"  4\t***Lie Detector***. The animal knows when a creature within 15 ft of it tells a lie.",
-			"  5\t***Fey Ancestry***. The animal has advantage on saving throws against being charmed or",
-			"    \tfrightened, and magic can't put it to sleep.",
-			"  6\t***Fey Step (1/Day)***. The animal, along with anything it is wearing or carrying,",
-			"    \tteleports up to 30 ft to an unoccupied space it can see.",
-			"  7\t***Quickness (Recharge 6)***. The animal can take the Dodge action as a bonus action.",
-			"  8\t***Shrouded Step***. The animal can't be tracked except by magical means, and it leaves",
-			"    \tbehind no tracks or other traces of its passage.",
-		].join("\n"),
-		joinString: "\n",
+			[
+				[" d8",  "Trait"],
+				["  1",  "***Bestow Luck (1/Day)***. As a Bonus Action, the animal chooses one creature it can see"],
+				["    ", "within 30 ft of it. The next ability check, attack roll, or saving throw the target"],
+				["    ", "makes in the next hour has Advantage."],
+				["  2",  "***Burst of Speed (Recharge 6)***. The animal can take the Dash action as a Bonus Action."],
+				["  3",  "***Camouflage***. The animal has Advantage on Dexterity (Stealth) checks it makes while"],
+				["    ", "outdoors."],
+				["  4",  "***Lie Detector***. The animal knows when a creature within 15 ft of it tells a lie."],
+				["  5",  "***Fey Ancestry***. The animal has Advantage on saving throws against being Charmed or"],
+				["    ", "Frightened, and magic can't put it to sleep."],
+				["  6",  "***Fey Step (1/Day)***. The animal, along with anything it is wearing or carrying,"],
+				["    ", "teleports up to 30 ft to an unoccupied space it can see."],
+				["  7",  "***Quickness (Recharge 6)***. The animal can take the Dodge action as a Bonus Action."],
+				["  8",  "***Shrouded Step***. The animal can't be tracked except by magical means, and it leaves"],
+				["    ", "behind no tracks or other traces of its passage."],
+			],
+		], "\n"),
+		joinString: "",
 	}],
 };
 CreatureList["valenar hound"] = { // contributed by Nod_Hero

@@ -769,7 +769,7 @@ BackgroundList["clan crafter"] = {
 		["Belt pouch (with coins and 10 gp gem)", "", 1],
 	],
 	feature: "Respect of the Stout Folk",
-	toolProfs: [["Artisan's Tools", 1]],
+	toolProfs: [["An Artisan's Tools", 1]],
 	languageProfs: ["Dwarvish"],
 	lifestyle: "comfortable",
 };
@@ -906,7 +906,7 @@ BackgroundList["far traveler"] = {
 		"Sightseer",
 		"Wanderer",
 	],
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "modest",
 };
@@ -936,7 +936,7 @@ BackgroundList["inheritor"] = {
 		"Written story, song, poem, or secret",
 		"Tattoo or other body marking",
 	],
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 };
@@ -954,7 +954,7 @@ BackgroundList["knight of the order"] = {
 	],
 	feature: "Knightly Regard",
 	extra: ["Name your Knightly Order"],
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "comfortable",
 };
@@ -972,7 +972,7 @@ BackgroundList["mercenary veteran"] = {
 	],
 	feature: "Mercenary Life",
 	extra: ["Name your Mercenary Company"],
-	toolProfs: [["Gaming Set", 1], "Vehicles (Land)"],
+	toolProfs: [["A Gaming Set", 1], "Vehicles (Land)"],
 	lifestyle: "modest",
 };
 BackgroundList["urban bounty hunter"] = {
@@ -987,7 +987,7 @@ BackgroundList["urban bounty hunter"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	feature: "Ear to the Ground",
-	toolProfs: [["Gaming Set, Instrument, or Thieves' Tools", 2]],
+	toolProfs: [["A Gaming Set, Instrument, or Thieves' Tools", 2]],
 	lifestyle: "poor",
 };
 BackgroundList["uthgardt tribe member"] = {
@@ -1003,7 +1003,7 @@ BackgroundList["uthgardt tribe member"] = {
 		["Belt pouch (with coins)", "", 1],
 	],
 	feature: "Uthgardt Heritage",
-	toolProfs: [["Artisan's Tools or Musical Instrument", 1]],
+	toolProfs: [["An Artisan's Tools or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "poor",
 };
@@ -1023,7 +1023,7 @@ BackgroundList["waterdhavian noble"] = {
 		["Purse (with coins)", "", 1],
 	],
 	feature: "Kept in Style",
-	toolProfs: [["Gaming Set or Musical Instrument", 1]],
+	toolProfs: [["A Gaming Set or Musical Instrument", 1]],
 	languageProfs: [1],
 	lifestyle: "wealthy",
 };
