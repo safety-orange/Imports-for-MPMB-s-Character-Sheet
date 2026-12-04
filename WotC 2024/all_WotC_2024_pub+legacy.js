@@ -11607,7 +11607,7 @@ AddSubClass("artificer", "artillerist", {
 				return n < 3 ? "" : n < 15 ? "1 cannon" : "2 cannons";
 			}),
 			action: [["action", " (create/dismiss)"], ["bonus action", " (activate)"]],
-			creaturesAdd: [["Eldritch Cannon"]],
+			creaturesAdd: [["Eldritch Cannon", true]],
 			creatureOptions: [{
 				name: "Eldritch Cannon",
 				source: [["EFA", 16]],
@@ -11871,12 +11871,7 @@ AddSubClass("artificer", "battle smith", {
 				"Whenever you finish a Long Rest, you can create a new **defender** if you have Smith's Tools in hand. If you already have a defender from this feature, the first one vanishes.",
 			],
 			action: [["bonus action", " (command)"], ["action", " (revive)"]],
-			extraLimitedFeatures: [{
-				name: "Steel Defender (Repair)",
-				usages: 3,
-				recovery: "Day",
-			}],
-			creaturesAdd: [["Steel Defender"]],
+			creaturesAdd: [["Steel Defender", true]],
 			creatureOptions: [{
 				name: "Steel Defender",
 				source: [["EFA", 19]],
@@ -32071,40 +32066,7 @@ BackgroundList["fisher"] = {
 	],
 	languageProfs: [1],
 	feature: "Harvest the Water",
-	trait: [
-		"I am unmoved by the wrath of nature.",
-		"My friends are my crew; we sink or float together.",
-		"I need long stretches of quiet to clear my head.",
-		"Rich folk don't know the satisfaction of hard work.",
-		"I laugh heartily, feel deeply, and fear nothing.",
-		"I work hard; nature offers no handouts.",
-		"I dislike bargaining; state your price and mean it.",
-		"Luck favors me, and I take risks others might not.",
-	],
-	ideal: [
-		["Camaraderie", "Camaraderie. Good people make even the longest voyage bearable. (Good)"],
-		["Luck", "Luck. Our luck depends on respecting its rules\u2014now throw this salt over your shoulder. (Lawful)"],
-		["Daring", "Daring. The richest bounty goes to those who risk everything. (Chaotic)"],
-		["Plunder", "Plunder. Take all that you can and leave nothing for the scavengers. (Evil)"],
-		["Balance", "Balance. Do not fish the same spot twice in a row; suppress your greed, and nature will reward you. (Neutral)"],
-		["Hard Work", "Hard Work. No wave can move a soul hard at work. (Any)"],
-	],
-	bond: [
-		"I lost something important in the deep sea, and I intend to find it.",
-		"Someone else's greed destroyed my livelihood, and I will be compensated.",
-		"I will fish the many famous waters of this land.",
-		"The gods saved me during a terrible storm, and I will honor their gift.",
-		"My destiny awaits me at the bottom of a particular pond in the Feywild.",
-		"I must repay my village's debt.",
-	],
-	flaw: [
-		"I am judgmental, especially of those I deem homebodies or otherwise lazy.",
-		"I become depressed and anxious if I'm away from the sea too long.",
-		"I have lived a hard life and find it difficult to empathize with others.",
-		"I am inclined to tell long-winded stories at inopportune times.",
-		"I work hard, but I play harder.",
-		"I am obsessed with catching an elusive aquatic beast, often to the detriment of other pursuits.",
-	],
+	// trait, ideal, bond, and flaw have been added to Ice Fisher in FRHoF
 	extra: [
 		"Select a Fishing Tale",
 		"Lobster wrestling",

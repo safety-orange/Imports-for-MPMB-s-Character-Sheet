@@ -1112,7 +1112,7 @@ AddSubClass("artificer", "artillerist", {
 				return n < 3 ? "" : n < 15 ? "1 cannon" : "2 cannons";
 			}),
 			action: [["action", " (create/dismiss)"], ["bonus action", " (activate)"]],
-			creaturesAdd: [["Eldritch Cannon"]],
+			creaturesAdd: [["Eldritch Cannon", true]],
 			creatureOptions: [{
 				name: "Eldritch Cannon",
 				source: [["EFA", 16]],
@@ -1376,12 +1376,7 @@ AddSubClass("artificer", "battle smith", {
 				"Whenever you finish a Long Rest, you can create a new **defender** if you have Smith's Tools in hand. If you already have a defender from this feature, the first one vanishes.",
 			],
 			action: [["bonus action", " (command)"], ["action", " (revive)"]],
-			extraLimitedFeatures: [{
-				name: "Steel Defender (Repair)",
-				usages: 3,
-				recovery: "Day",
-			}],
-			creaturesAdd: [["Steel Defender"]],
+			creaturesAdd: [["Steel Defender", true]],
 			creatureOptions: [{
 				name: "Steel Defender",
 				source: [["EFA", 19]],
