@@ -4302,11 +4302,11 @@ FeatsList["crossbow expert"] = {
 	source: [["P", 165]],
 	descriptionFull: [
 		"Thanks to extensive practice with the crossbow, you gain the following benefits:",
-		" \u2022 You ignore the loading quality of crossbows with which you are proficient.",
+		" \u2022 You ignore the loading property of crossbows with which you are proficient.",
 		" \u2022 Being within 5 feet of a hostile creature doesn't impose disadvantage on your ranged attack rolls.",
 		" \u2022 When you use the Attack action and attack with a one-handed weapon, you can use a bonus action to attack with a hand crossbow you are holding.",
 	],
-	description: "I ignore the loading quality of crossbows I'm proficient with. I don't suffer disadv. on ranged attack rolls for being within 5 ft of a hostile. When I attack with a one-handed weapon in my Attack action, I can use a bonus action to attack with a hand crossbow I'm holding.",
+	description: "I ignore the loading property of crossbows I'm proficient with. I don't suffer disadvantage on ranged attack rolls for being within 5 ft of a hostile creature. When I attack with a one-handed weapon during my Attack action, I can use a bonus action to attack with a hand crossbow I'm holding.",
 	action: [["bonus action", " (with Attack action)"]],
 	calcChanges: {
 		atkAdd: [

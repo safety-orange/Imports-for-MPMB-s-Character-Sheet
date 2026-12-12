@@ -49,6 +49,18 @@ AddSubClass("barbarian", "wild heart", {
 				firstCol: SpellRitualTag,
 				spellcastingAbility: 5,
 			}],
+			spellChanges: {
+				"beast sense": {
+					time: "10 min",
+					timeFull: "Only cast as a Ritual",
+					changes: "Using my Animal Speaker feature, I can cast *Beast Sense*, but only as a Ritual.",
+				},
+				"speak with animals": {
+					time: "10 min",
+					timeFull: "Only cast as a Ritual",
+					changes: "Using my Animal Speaker feature, I can cast *Speak with Animals*, but only as a Ritual.",
+				},
+			},
 		},
 		"subclassfeature3.1": {
 			name: "Rage of the Wilds",
@@ -109,6 +121,13 @@ AddSubClass("barbarian", "wild heart", {
 				selection: ["commune with nature"],
 				firstCol: SpellRitualTag,
 			}],
+			spellChanges: {
+				"commune with nature": {
+					time: "11 min",
+					timeFull: "Only cast as a Ritual",
+					changes: "Using my Nature Speaker feature, I can cast *Commune with Nature*, but only as a Ritual.",
+				},
+			},
 		},
 		"subclassfeature14": {
 			name: "Power of the Wilds",
@@ -1294,12 +1313,12 @@ AddSubClass("fighter", "psi warrior", {
 			minlevel: 3,
 			description: levels.map(function (n) {
 				var txt = "";
-				if (n < 18) {
+				if (n < 15) {
 					txt = desc([
 						"I gain a pool of Psionic Energy Dice (PsiD) that fuel my Psi Warrior abilities.",
 						"I regain one expended PsiD on a Short Rest and regain all PsiD after a Long Rest.",
 					]);
-				} else if (n < 20) {
+				} else if (n < 18) {
 					txt = desc("I regain one expended Psionic Energy Die (PsiD) on a Short Rest, and all after a Long Rest.");
 				}
 				return txt;
@@ -1353,7 +1372,9 @@ AddSubClass("fighter", "psi warrior", {
 			name: "Telekinetic Thrust",
 			source: [["PHB24", 99]],
 			minlevel: 7,
-			description: " [improves Psionic Strike, see above]",
+			description: levels.map(function (n) {
+				return n < 18 ? " [improves Psionic Strike]" : undefined;
+			}),
 		},
 		"subclassfeature7.1": {
 			name: "Psi-Powered Leap",
@@ -1377,6 +1398,11 @@ AddSubClass("fighter", "psi warrior", {
 			additional: "1 PsiD",
 			dmgres: ["Psychic"],
 		},
+		"tactical shift": Object.assign({}, ClassList.fighter.features["tactical shift"], {
+			description: levels.map(function (n) {
+				return n < 15 ? ClassList.fighter.features["tactical shift"].description : undefined;
+			}),
+		}),
 		"subclassfeature15": {
 			name: "Bulwark of Force",
 			source: [["PHB24", 99]],
@@ -1854,11 +1880,11 @@ AddSubClass("paladin", "glory", {
 				" \u2022 ***Charismatic***. I have advantage on all Charisma checks.",
 				" \u2022 ***Saving Throw Reroll***. As a Reaction " + (typePF ? "when" : "if") + " I fail a save, I can reroll it but must use that roll.",
 				" \u2022 ***Unerring Strike***. Once on each of my turns I can turn an attack that I missed into a hit.",
-				"I can expend a level 5+ spell slot (SS 5+) to restore my use of this feature.",
+				"I can expend a level 5 spell slot (SS 5) to restore my use of this feature.",
 			]),
 			recovery: "Long Rest",
 			usages: 1,
-			altResource: "SS 5+",
+			altResource: "SS 5",
 			action: [
 				["bonus action", " (activate)"],
 				["reaction", " (reroll save)"],
@@ -1930,11 +1956,11 @@ AddSubClass("paladin", "ancients", {
 				" \u2022 ***Diminish Defiance***. Enemies in my aura have Disadv on saves vs my spells and CD options.",
 				" \u2022 ***Regeneration***. At the start of each of my turns I regain 10 Hit Points.",
 				" \u2022 ***Swift Spells***. I can cast spells with a casting time of an action " + (typePF ? "using" : "as") + " a Bonus Action instead.",
-				"I can end it for free. I can expend a level 5+ spell slot (SS 5+) to restore use of this feature.",
+				"I can end it for free. I can expend a level 5 spell slot (SS 5) to restore use of this feature.",
 			]),
 			recovery: "Long Rest",
 			usages: 1,
-			altResource: "SS 5+",
+			altResource: "SS 5",
 			action: [["bonus action", ""]],
 		},
 	},
@@ -1996,11 +2022,11 @@ AddSubClass("paladin", "vengeance", {
 				"As a Bonus Action, I can gain the following benefits for 10 min or until I end it (no action).",
 				" \u2022 ***Flight***. Spectral wings give me 60 ft Fly Speed, and I can hover.",
 				" \u2022 ***Frightful Aura***. When an enemy starts its turn in my aura they must make a Wis save or be Frightened for 1 min or until damaged. While Frightened, attack rolls have Adv vs them.",
-				"I can expend a level 5+ spell slot (SS 5+) to restore my use of this feature.",
+				"I can expend a level 5 spell slot (SS 5) to restore my use of this feature.",
 			]),
 			recovery: "Long Rest",
 			usages: 1,
-			altResource: "SS 5+",
+			altResource: "SS 5",
 			action: [["bonus action", ""]],
 		},
 	},
@@ -5368,7 +5394,7 @@ FeatsList["piercer"] = {
 							var size = Number(val.replace(/.+d/, ""));
 							return size > acc ? size : acc;
 						}, 0);
-						descrAdd += "; Crit: +1" + dieSize + " dmg";
+						descrAdd += "; Crit: +1d" + dieSize + " dmg";
 					};
 					fields.Description += (fields.Description ? "; " : "") + descrAdd;
 				};
