@@ -10668,7 +10668,7 @@ AddSubClass("cleric", "knowledge", {
 			toolProfs: [["Artisan's Tools", 1]],
 			spellcastingExtra: ["command", "comprehend languages", "detect magic", "detect thoughts", "identify", "mind spike", "dispel magic", "nondetection", "tongues", "arcane eye", "banishment", "confusion", "legend lore", "scrying", "synaptic static"],
 			extraname: "Blessing of Knowledge",
-			extratimes: 2,
+			extraTimes: 2,
 			extrachoices: ["Arcana Proficiency and Expertise", "History Proficiency and Expertise", "Nature Proficiency and Expertise", "Religion Proficiency and Expertise"],
 			"arcana proficiency and expertise": {
 				name: "Arcana Proficiency and Expertise",
@@ -11336,11 +11336,10 @@ AddSubClass("rogue", "scion of the three", {
 }, true);
 AddSubClass("sorcerer", "spellfire", {
 	regExpSearch: /^(?=.*spellfire)(?=.*sorcer(y|er)).*$/i,
-	regExpSearch: /spellfire/i,
 	subname: "Spellfire Sorcery",
 	subnameShort: "Spellfire",
 	source: [["FRHoF", 24]],
-	subname: "Spellfire Sorcerer",
+	fullname: "Spellfire Sorcerer",
 	features: {
 		"subclassfeature3": { // includes Honed Spellfire
 			name: "Spellfire Burst",
@@ -11568,7 +11567,7 @@ BackgroundList["chondathan freebooter"] = {
 	feature: "Chondathan Freebooter",
 };
 BackgroundFeatureList["chondathan freebooter"] = {
-	description: "Though most youths in Chondath accept their compulsory military service, I bristled at that authoritarian attempt to control my life. I forsook my nationhood and given name and worked as a freebooter on the first ship that would have me, travelling the Vilhon Reach, Though I've never sailed far from land, I " + (typePF ? "with" : "have") + " deep local connections and broad experience.",
+	description: "Though most youths in Chondath accept their compulsory military service, I bristled at that authoritarian attempt to control my life. I forsook my nationhood and given name and worked as a freebooter on the first ship that would have me, travelling the Vilhon Reach, Though I've never sailed far from land, I " + (typePF ? "make up for it with" : "have") + " deep local connections and broad experience.",
 	source: [["FRHoF", 28]],
 	featsAdd: ["Skilled"],
 	descriptionFull: "Though most youths in Chondath accept their four-year term of compulsory military service, you bristled at that authoritarian attempt to control your life. You forsook your nationhood, discarded your given name, and worked as a freebooter with the first ship that would have you. Since then, you've traveled the Vilhon Reach. Though you've never sailed more than a few dozen leagues from land, you make up for it with deep local connections and the breadth of your experiences.",
@@ -12229,21 +12228,21 @@ FeatsList["purple dragon rook"] = {
 	"insight": {
 		description: [
 			"##Entreat##. I gain proficiency in Insight.",
-			"##Rallying Cry (1\xD7 per Long Rest)##. When I roll Initiative and am not Incapacitated, I can choose a number of creatures equal to my Proficiency Bonus that I can see within 30 ft. Those creatures gain Heroic Inspiratio",
+			"##Rallying Cry (1\xD7 per Long Rest)##. When I roll Initiative and am not Incapacitated, I can choose a number of creatures equal to my Proficiency Bonus that I can see within 30 ft. Those creatures gain Heroic Inspiration.",
 		],
 		skills: ["Insight"],
 	},
 	"performance": {
 		description: [
 			"##Entreat##. I gain proficiency in Performance.",
-			"##Rallying Cry (1\xD7 per Long Rest)##. When I roll Initiative and am not Incapacitated, I can choose a number of creatures equal to my Proficiency Bonus that I can see within 30 ft. Those creatures gain Heroic Inspiratio",
+			"##Rallying Cry (1\xD7 per Long Rest)##. When I roll Initiative and am not Incapacitated, I can choose a number of creatures equal to my Proficiency Bonus that I can see within 30 ft. Those creatures gain Heroic Inspiration.",
 		],
 		skills: ["Performance"],
 	},
 	"persuasion": {
 		description: [
 			"##Entreat##. I gain proficiency in Persuasion.",
-			"##Rallying Cry (1\xD7 per Long Rest)##. When I roll Initiative and am not Incapacitated, I can choose a number of creatures equal to my Proficiency Bonus that I can see within 30 ft. Those creatures gain Heroic Inspiratio",
+			"##Rallying Cry (1\xD7 per Long Rest)##. When I roll Initiative and am not Incapacitated, I can choose a number of creatures equal to my Proficiency Bonus that I can see within 30 ft. Those creatures gain Heroic Inspiration.",
 		],
 		skills: ["Persuasion"],
 	},
@@ -12254,7 +12253,7 @@ FeatsList["spellfire spark"] = {
 	type: "origin",
 	description: [
 		"##Magic Absorption##. Once per turn when I take damage from a spell or magical effect, I reduce it by 1d4, unless " + (typePF ? "" : "I'm ") + "Incapacitated.",
-		"##Spellfire Flame##. I know *Sacred Flame* and can cast it using IInt, Wis, or Cha (chosen with this feat). My Proficiency Bonus times per Long Rest, I can also cast it as a Bonus Action.",
+		"##Spellfire Flame##. I know *Sacred Flame* and can cast it using Int, Wis, or Cha (chosen with this feat). My Proficiency Bonus times per Long Rest, I can also cast it as a Bonus Action.",
 	],
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -12276,10 +12275,12 @@ FeatsList["spellfire spark"] = {
 		selection: ["sacred flame"],
 	}],
 	spellChanges: {
-		firstCol: "oncelr",
-		time: "Bns",
-		changes: "I can cast this cantrip as a Bonus Action a number of times equal to my Proficiency Bonus per Long Rest.",
-		affectsDuplicates: "firstOnly",
+		"sacred flame": {
+			firstCol: "oncelr",
+			time: "Bns",
+			changes: "I can cast this cantrip as a Bonus Action a number of times equal to my Proficiency Bonus per Long Rest.",
+			affectsDuplicates: "firstOnly",
+		},
 	},
 };
 FeatsList["tyro of the gauntlet"] = {
@@ -13332,9 +13333,8 @@ SpellsList["elminster's effulgent spheres"] = {
 	},
 };
 SpellsList["elminster's effulgent spheres-1-effects"] = {
-	name: "Elminster's Effulgent Spheres",
-	nameShort: "Elminster's Eff. Spheres",
-	classes: ["druid", "sorcerer", "wizard"],
+	name: "Elminster's Effulgent Spheres: Effects",
+	nameShort: "E's Eff. Spheres: Effects",
 	source: [["FRHoF", 144]],
 	level: 6,
 	school: "Evoc",
@@ -13344,7 +13344,6 @@ SpellsList["elminster's effulgent spheres-1-effects"] = {
 	duration: "SoT/instant",
 	description: "React after elemental dmg: Resistance till SoT; Bns: 120 ft spell attack for 3d6 elemental dmg",
 	descriptionFull: SpellsList["elminster's effulgent spheres"].descriptionFull,
-	dependencies: ["elminster's effulgent spheres-1-effects"],
 	multipleDmgTypes: {
 		dmgTypes: ["acid", "cold", "fire", "lightning", "thunder"],
 		inDescriptionAs: "elemental|elem\\.",
