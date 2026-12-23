@@ -9,6 +9,7 @@ SourceList["FRHoF"] = {
 	abbreviationSpellsheet: "HF",
 	group: "Campaign Sourcebooks",
 	campaignSetting: "Forgotten Realms",
+	url: "https://marketplace.dndbeyond.com/BB-ForgottenRealms-25/D4712000",
 	date: "2025/11/11",
 };
 
@@ -3233,6 +3234,7 @@ SourceList["FRAiF"] = {
 	abbreviation: "FRAiF",
 	group: "Campaign Sourcebooks",
 	campaignSetting: "Forgotten Realms",
+	url: "https://marketplace.dndbeyond.com/BB-ForgottenRealms-25/D4714000",
 	date: "2025/11/11",
 };
 
