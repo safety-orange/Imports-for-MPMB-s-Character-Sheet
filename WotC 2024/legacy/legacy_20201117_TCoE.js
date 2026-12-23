@@ -1846,8 +1846,27 @@ RunFunctionAtEnd(function () {
 				return WeaponsList[n] && /Martial/i.test(WeaponsList[n].type);
 			});
 		},
-		choices: [],
 		choicesFightingStyles: true, // To tell the sheet to include this when testing which fighting styles were selected
+		choices: ["Superior Technique"],
+		"superior technique": { // only available for a fighter and not as a feat, so add it directly
+			source: [["T", 41], ["UA:CFV", 5]],
+			description: "",
+			calculate: "event.value = 'I learn one maneuvers of my choice from those available to the Battle Master (2nd page \"Choose Feature\" button). The saving throw DC for this is ' + (8 + Number(How('Proficiency Bonus')) + Math.max(Number(What('Str Mod')), Number(What('Dex Mod')))) + ' (8 + proficiency bonus + Str/Dex mod). I gain one superiority die (d6), which I regain when I finish a short rest. I can replace this Fighting Style whenever I gain an ASI.';",
+			prereqeval: prereqevalFightingStyle,
+			bonusClassExtrachoices: [{
+				"class": "fighter",
+				subclass: "fighter-battle master",
+				feature: "subclassfeature3.1",
+				bonus: 1,
+			}],
+			extraLimitedFeatures: [{
+				name: "Superiority Dice",
+				usages: 1,
+				additional: "d6",
+				recovery: "Short Rest",
+				addToExisting: true,
+			}],
+		},
 	};
 	// The choice is named like the choices of a class' Fighting Style feature, so that GetFightingStyleSelection() returns the same key for both
 	var prereqevalFightingStyle = function (v) {

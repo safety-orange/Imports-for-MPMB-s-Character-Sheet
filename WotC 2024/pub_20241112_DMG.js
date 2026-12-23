@@ -86,7 +86,7 @@ FeatsList["blessing of wound closure"] = {
 	type: "supernatural gift (blessing)",
 	description: [
 		"This Blessing functions as a *Periapt of Wound Closure*" + (typePF ? "." : ", which give me the following benefits."),
-		"***Life Preservation***. Whenever I make a Death Saving Throw, I can change a roll of 9 or less to a 10, turning a failure into a success. ***Natural Healing Boost***. Whenever I roll a Hit Point Die to regain Hit Points, I double the number of Hit Points it restores.",
+		"##Life Preservation##. Whenever I make a Death Saving Throw, I can change a roll of 9 or less to a 10, turning a failure into a success. ##Natural Healing Boost##. Whenever I roll a Hit Point Die to regain Hit Points, I double the number of Hit Points it restores.",
 	],
 	descriptionFull: "This Blessing grants you the benefits of a *Periapt of Wound Closure*.",
 };
@@ -1446,7 +1446,7 @@ MagicItemsList["lute of thunderous thumping"] = {
 	magicItemTable: ["Armaments", "Implements"],
 	description: [
 		"This reinforced lute can be wielded as a magic Club that deals +2d8 Thunder damage.",
-		"***Sing and Swing***. Bards can use their Charisma modifier instead of their Strength modifier when making a melee attack roll with the lute, provided they sing or hum while making the attack.",
+		"##Sing and Swing##. Bards can use their Charisma modifier instead of their Strength modifier when making a melee attack roll with the lute, provided they sing or hum while making the attack.",
 	],
 	descriptionFull: [
 		"This reinforced lute can be wielded as a magic Club that deals an extra 2d8 Thunder damage on a hit.",
@@ -2108,7 +2108,7 @@ MagicItemsList["sword of vengeance"] = {
 	magicItemTable: "Armaments",
 	attunement: true,
 	cursed: true,
-	description: "I gain a +1 bonus to attack rolls and damage rolls made with this magic weapon." + (typePF ? " " : "\n") + "***Curse***. I can't part with it and have Disadv" + (typePF ? "" : "antage") + " on attacks with other weapons. " + (typePF ? "If" : "Whenever") + " I take damage in combat, I must make a DC 15 Wis" + (typePF ? " save" : "dom saving throw") + " or attack the attacker until one of us drops to 0 HP or I can't reach them to attack in melee.",
+	description: "I gain a +1 bonus to attack rolls and damage rolls made with this magic weapon." + (typePF ? " " : "\n") + "##Curse##. I can't part with it and have Disadv" + (typePF ? "" : "antage") + " on attacks with other weapons. " + (typePF ? "If" : "Whenever") + " I take damage in combat, I must make a DC 15 Wis" + (typePF ? " save" : "dom saving throw") + " or attack the attacker until one of us drops to 0 HP or I can't reach them to attack in melee.",
 	descriptionFull: [
 		"You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.",
 		"***Curse***. This weapon is cursed and possessed by a vengeful spirit. Becoming attuned to it extends the curse to you. As long as you remain cursed, you are unwilling to part with the weapon, keeping it on your person at all times. While attuned to this weapon, you have Disadvantage on attack rolls made with weapons other than this one.",
@@ -2153,7 +2153,7 @@ MagicItemsList["sylvan talon"] = {
 	attunement: true,
 	description: [
 		"While this weapon is on my person, I understand the non-\u200Awritten communication of all Fey, and they understand mine.",
-		"***Secret Message***. As a Magic action once per dawn, I can use the weapon to cast *Message*.",
+		"##Secret Message##. As a Magic action once per dawn, I can use the weapon to cast *Message*.",
 	],
 	descriptionFull: [
 		"While this weapon is on your person, you understand the non-written communication of all Fey, and they understand yours.",
@@ -2577,7 +2577,7 @@ WeaponsList["revolver"] = {
 	weight: 3,
 	description: "Ammunition, Reload (6 shots)",
 	ammo: "firearm bullet",
-	mastery: "Sap",
+	mastery: "sap",
 	defaultExcluded: true,
 	tooltip: DMG24_Reload,
 };

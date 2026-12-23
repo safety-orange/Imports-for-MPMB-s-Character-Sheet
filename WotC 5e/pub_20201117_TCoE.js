@@ -6164,6 +6164,11 @@ RunFunctionAtEnd(function () {
 			description: "My unarmed strikes deal 1d6 damage, or 1d8 if I'm not wielding any weapons or a shield. At the start of each of my turns, I can deal 1d4 bludgeoning damage to one creature grappled by me. I can replace this fighting style for another whenever I gain an Ability Score Improvement.",
 			source: [["T", 42]],
 		},
+		"superior technique": {
+			description: "",
+			calculate: "event.value = 'I learn one maneuvers of my choice from those available to the Battle Master (2nd page \"Choose Feature\" button). The saving throw DC for this is ' + (8 + Number(How('Proficiency Bonus')) + Math.max(Number(What('Str Mod')), Number(What('Dex Mod')))) + ' (8 + proficiency bonus + Str/Dex mod). I gain one superiority die (d6), which I regain when I finish a short rest. I can replace this fighting style whenever I gain an ASI.';",
+			source: [["T", 41], ["UA:CFV", 5]],
+		},
 	};
 	FtngStyles.choices.forEach(function (sName) {
 		var sNameLC = sName.toLowerCase();
@@ -6171,7 +6176,7 @@ RunFunctionAtEnd(function () {
 		FeatsList["fighting initiate"].choices.push(sName);
 		if (!FeatsList["fighting initiate"][sNameLC]) {
 			FeatsList["fighting initiate"][sNameLC] = {
-				description: FtngStyles[sNameLC].description.replace(/^\n   /i, "").replace(/\n   /g, ". ") + ". I can replace this fighting style whenever I gain an ASI.",
+				description: FtngStyles[sNameLC].description.replace(/^\n */i, "").replace(/\n */g, ". ") + ". I can replace this fighting style whenever I gain an ASI.",
 				source: FtngStyles[sNameLC].source ? FtngStyles[sNameLC].source : FtngStyles.source,
 			}
 		}
@@ -6188,6 +6193,7 @@ RunFunctionAtEnd(function () {
 			if (!FeatsList["fighting initiate"][sNameLC].prerequisite) FeatsList["fighting initiate"][sNameLC].prerequisite = sName + " Fighting Style is not selected anywhere else."
 		};
 	});
+	FeatsList["fighting initiate"].choices.sort();
 });
 FeatsList["gunner"] = {
 	name: "Gunner",

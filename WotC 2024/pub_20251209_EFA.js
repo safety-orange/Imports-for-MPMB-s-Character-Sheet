@@ -850,8 +850,8 @@ AddSubClass("artificer", "armorer", {
 			}),
 			descriptionFull: [
 				"***Dreadnaught***. You design your armor to become a towering juggernaut in battle. It has the following features:",
-				" **\u2022 Force Demolisher**. An arcane wrecking ball or sledgehammer projects from your armor. The demolisher counts as a Simple Melee weapon with the Reach property, and it deals 1d10 Force damage on a hit. If you hit a creature that is at least one size smaller than you with the demolisher, you can push the creature up to 10 feet straight away from yourself or pull the creature up to 10 feet toward yourself.",
-				" **\u2022 Giant Stature**. As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn't enough room for you to increase your size, your size doesn't change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.",
+				" \u2022 **Force Demolisher**. An arcane wrecking ball or sledgehammer projects from your armor. The demolisher counts as a Simple Melee weapon with the Reach property, and it deals 1d10 Force damage on a hit. If you hit a creature that is at least one size smaller than you with the demolisher, you can push the creature up to 10 feet straight away from yourself or pull the creature up to 10 feet toward yourself.",
+				" \u2022 **Giant Stature**. As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn't enough room for you to increase your size, your size doesn't change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.",
 			],
 			limfeaname: "Dreadnaught Armor (Giant Stature)",
 			usages: "Giant Stature, Int mod per ",
@@ -886,8 +886,8 @@ AddSubClass("artificer", "armorer", {
 			}),
 			descriptionFull: [
 				"***Guardian***. You design your armor to be in the front line of conflict. It has the following features:",
-				" **\u2022 Thunder Pulse**. You can discharge concussive blasts with strikes from your armor. The pulse counts as a Simple Melee weapon and deals 1d8 Thunder damage on a hit. A creature hit by the pulse has Disadvantage on attack rolls against targets other than you until the start of your next turn.",
-				" **\u2022 Defensive Field**. While Bloodied, you can take a Bonus Action to gain Temporary Hit Points equal to your Artificer level. You lose these Temporary Hit Points if you doff the armor.",
+				" \u2022 **Thunder Pulse**. You can discharge concussive blasts with strikes from your armor. The pulse counts as a Simple Melee weapon and deals 1d8 Thunder damage on a hit. A creature hit by the pulse has Disadvantage on attack rolls against targets other than you until the start of your next turn.",
+				" \u2022 **Defensive Field**. While Bloodied, you can take a Bonus Action to gain Temporary Hit Points equal to your Artificer level. You lose these Temporary Hit Points if you doff the armor.",
 			],
 			action: [["bonus action", "Guardian Armor (Defensive Field)"]],
 			weaponOptions: [{
@@ -925,9 +925,9 @@ AddSubClass("artificer", "armorer", {
 			}),
 			descriptionFull: [
 				"***Infiltrator***. You customize your armor for subtler undertakings. It has the following features:",
-				" **\u2022 Lightning Launcher**. A gemlike node appears on your armor, from which you can shoot bolts of lightning. The launcher counts as a Simple Ranged weapon with a normal range of 90 feet and a long range of 300 feet, and it deals 1d6 Lightning damage on a hit. Once on each of your turns when you hit a creature with the launcher, you can deal an extra 1d6 Lightning damage to that target.",
-				" **\u2022 Powered Steps**. Your Speed increases by 5 feet.",
-				" **\u2022 Dampening Field**. You have Advantage on Dexterity (Stealth) checks. If the armor imposes Disadvantage on such checks, the Advantage and Disadvantage cancel each other, as normal.",
+				" \u2022 **Lightning Launcher**. A gemlike node appears on your armor, from which you can shoot bolts of lightning. The launcher counts as a Simple Ranged weapon with a normal range of 90 feet and a long range of 300 feet, and it deals 1d6 Lightning damage on a hit. Once on each of your turns when you hit a creature with the launcher, you can deal an extra 1d6 Lightning damage to that target.",
+				" \u2022 **Powered Steps**. Your Speed increases by 5 feet.",
+				" \u2022 **Dampening Field**. You have Advantage on Dexterity (Stealth) checks. If the armor imposes Disadvantage on such checks, the Advantage and Disadvantage cancel each other, as normal.",
 			],
 			weaponOptions: [{
 				regExpSearch: /^(?=.*lightning)(?=.*launcher).*$/i,
@@ -1513,8 +1513,8 @@ AddSubClass("artificer", "battle smith", {
 			}),
 			descriptionFull: [
 				"When either you hit a target with an attack roll using a magic weapon or your **Steel Defender** hits a target, you can channel magical energy through the strike to create one of the following effects:",
-				" **\u2022 Destructive Energy**. The target takes an extra 2d6 Force damage.",
-				" **\u2022 Restorative Energy**. Choose one creature or object you can see within 30 feet of the target. Healing energy flows into the chosen recipient, restoring 2d6 Hit Points to it.",
+				" \u2022 **Destructive Energy**. The target takes an extra 2d6 Force damage.",
+				" \u2022 **Restorative Energy**. Choose one creature or object you can see within 30 feet of the target. Healing energy flows into the chosen recipient, restoring 2d6 Hit Points to it.",
 				"You can use this energy a number of times equal to your Intelligence modifier (minimum of once), but you can do so no more than once per turn. You regain all expended uses when you finish a Long Rest.",
 			],
 			additional: levels.map(function (n) {
@@ -2325,10 +2325,10 @@ RaceList["shifter"] = {
 		"***Darkvision***. You have Darkvision with a range of 60 feet.",
 		"***Shifting***. As a Bonus Action, you can shape-shift to assume a more bestial appearance. This transformation lasts for 1 minute or until you revert to your normal appearance as a Bonus Action. When you shift, you gain Temporary Hit Points equal to 2 times your Proficiency Bonus. You can shift a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.",
 		"Whenever you shift, you gain the benefit of one of the following options (choose when you select this species)",
-		" **\u2022 Beasthide**. You gain 1d6 additional Temporary Hit Points. While shifted, you have a +1 bonus to your Armor Class.",
-		" **\u2022 Longtooth**. When you shift and as a Bonus Action on your other turns while shifted, you can use your elongated fangs to make an Unarmed Strike. If you hit with this Unarmed Strike and deal damage, you can deal Piercing damage equal to 1d6 plus your Strength modifier, instead of the normal damage of an Unarmed Strike.",
-		" **\u2022 Swiftstride**. While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesn't provoke Opportunity Attacks.",
-		" **\u2022 Wildhunt**. While shifted, you have Advantage on Wisdom checks. Additionally, no creature within 30 feet of you can have Advantage on an attack roll against you unless you have the Incapacitated condition.",
+		" \u2022 **Beasthide**. You gain 1d6 additional Temporary Hit Points. While shifted, you have a +1 bonus to your Armor Class.",
+		" \u2022 **Longtooth**. When you shift and as a Bonus Action on your other turns while shifted, you can use your elongated fangs to make an Unarmed Strike. If you hit with this Unarmed Strike and deal damage, you can deal Piercing damage equal to 1d6 plus your Strength modifier, instead of the normal damage of an Unarmed Strike.",
+		" \u2022 **Swiftstride**. While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesn't provoke Opportunity Attacks.",
+		" \u2022 **Wildhunt**. While shifted, you have Advantage on Wisdom checks. Additionally, no creature within 30 feet of you can have Advantage on an attack roll against you unless you have the Incapacitated condition.",
 	],
 	// from ERftLW
 	age: " reach young adulthood at age 10 and rarely live over 70",
@@ -2482,8 +2482,8 @@ FeatsList["aberrant dragonmark"] = {
 	type: "dragonmark",
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("aberrant dragonmark"); },
-	description: typePF ? "***Fortitude (1/LR)***. As a Reaction when I fail Con save, add +1d4. ***Magic***. Sorcerer cantrip \x26 level 1 spell. Spell is always prepared and 1/SR cast without spell slot. ***Surge***. When I cast this spell, I can expend and roll 1 HD. Even: gain roll as Temp HP. Odd: deal roll Force damage to a creature in 30 ft (or me if none in range)." :
-		"***Fortitude (1/LR)***. As a Reaction when I fail a Con save, I can add +1d4. ***Magic***. I know a Sorcerer cantrip and level 1 spell, which is always prepared and I can cast it without a spell slot 1/SR. ***Surge***. When I cast this spell, I can expend and roll 1 HD. Even: gain roll as Temp HP. Odd: deal roll Force damage to a creature within 30 ft (or to me if none in range).",
+	description: typePF ? "##Fortitude (1/LR)##. As a Reaction when I fail Con save, add +1d4. ##Magic##. Sorcerer cantrip \x26 level 1 spell. Spell is always prepared and 1/SR cast without spell slot. ##Surge##. When I cast this spell, I can expend and roll 1 HD. Even: gain roll as Temp HP. Odd: deal roll Force damage to a creature in 30 ft (or me if none in range)." :
+		"##Fortitude (1/LR)##. As a Reaction when I fail a Con save, I can add +1d4. ##Magic##. I know a Sorcerer cantrip and level 1 spell, which is always prepared and I can cast it without a spell slot 1/SR. ##Surge##. When I cast this spell, I can expend and roll 1 HD. Even: gain roll as Temp HP. Odd: deal roll Force damage to a creature within 30 ft (or to me if none in range).",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Aberrant Fortitude***. When you fail a Constitution saving throw, you can take a Reaction to roll 1d4 and add the number rolled to the save, potentially turning the failure into a success. Once you've used this benefit, you can't use it again until you finish a Long Rest.",
@@ -2516,7 +2516,7 @@ FeatsList["mark of detection"] = {
 	type: "dragonmark",
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of detection"); },
-	description: "***Deductive Intuition***. I add +1d4 to " + (typePF ? "Int" : "Intelligence") + " (Investigation) and " + (typePF ? "Wis" : "Wisdom") + " (Insight) checks. ***Magical Detection***. I always have *Detect Magic* and *Detect Poison and Disease* prepared, and from level 3 also *See Invisibility*. I can cast each once per Long Rest without a spell slot. ***Spells of the Mark***. Add to my class spell lists.",
+	description: "##Deductive Intuition##. I add +1d4 to " + (typePF ? "Int" : "Intelligence") + " (Investigation) and " + (typePF ? "Wis" : "Wisdom") + " (Insight) checks. ##Magical Detection##. I always have *Detect Magic* and *Detect Poison and Disease* prepared, and from level 3 also *See Invisibility*. I can cast each once per Long Rest without a spell slot. ##Spells of the Mark##. Add to my class spell lists.",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Deductive Intuition***. When you make an Intelligence (Investigation) or Wisdom (Insight) check, you can roll 1d4 and add the number rolled to the ability check.",
@@ -2564,9 +2564,9 @@ FeatsList["mark of finding"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of finding"); },
 	description: [
-		"***Hunter's Intuition***. I can add +1d4 to Wisdom (Perception or Survival) checks.",
-		"***Finder's Magic***. I always have *Hunter's Mark* prepared, and from level 3 also *Locate Object*. I can cast each once per Long Rest without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
+		"##Hunter's Intuition##. I can add +1d4 to Wisdom (Perception or Survival) checks.",
+		"##Finder's Magic##. I always have *Hunter's Mark* prepared, and from level 3 also *Locate Object*. I can cast each once per Long Rest without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
 	].join(typePF ? " " : "\n"),
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -2613,7 +2613,7 @@ FeatsList["mark of handling"] = {
 	type: "dragonmark",
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of handling"); },
-	description: "***Wild Intuition***. I add +1d4 to " + (typePF ? "Int" : "Intelligence") + " (Nature) and " + (typePF ? "Wis" : "Wisdom") + " (Animal Handling) checks. ***Primal Connection***. I always have *Animal Friendship* and *Speak with Animals* prepared. I can cast each " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot. From level 3, they can target a " + (typePF ? "Int \u22643 Monstrosity" : "Monstrosity with Intelligence 3 or less") + ". ***Spells of the Mark***. Add to my class spell lists.",
+	description: "##Wild Intuition##. I add +1d4 to " + (typePF ? "Int" : "Intelligence") + " (Nature) and " + (typePF ? "Wis" : "Wisdom") + " (Animal Handling) checks. ##Primal Connection##. I always have *Animal Friendship* and *Speak with Animals* prepared. I can cast each " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot. From level 3, they can target a " + (typePF ? "Int \u22643 Monstrosity" : "Monstrosity with Intelligence 3 or less") + ". ##Spells of the Mark##. Add to my class spell lists.",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Wild Intuition***. When you make an Intelligence (Nature) or Wisdom (Animal Handling) check, you can roll 1d4 and add the number rolled to the ability check.",
@@ -2670,9 +2670,9 @@ FeatsList["mark of healing"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of healing"); },
 	description: [
-		"***Medical Intuition***. I add +1d4 to Wisdom (Medicine) checks and checks with a Herbalism Kit.",
-		"***Healing Touch***. I always have *Cure Wounds* prepared, and from level 3 also *Lesser Restoration*. I can cast each once per Long Rest without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
+		"##Medical Intuition##. I add +1d4 to Wisdom (Medicine) checks and checks with a Herbalism Kit.",
+		"##Healing Touch##. I always have *Cure Wounds* prepared, and from level 3 also *Lesser Restoration*. I can cast each once per Long Rest without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
 	].join(typePF ? " " : "\n"),
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -2719,7 +2719,7 @@ FeatsList["mark of hospitality"] = {
 	type: "dragonmark",
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of hospitality"); },
-	description: (typePF ? "***Spells of the Mark***. Add to my class spell lists. " : "") + "***Ever Hospitable***. I add +1d4 to " + (typePF ? "Cha" : "Charisma") + " (Persuasion) checks and checks with Brewer's Supplies or Cook's Utensils. ***Innkeeper's Magic***. I always have *Purify Food and Drink* and *Unseen Servant* prepared, and " + (typePF ? "at" : "from") + " level 3 also *Calm Emotions*. I can cast each " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot." + (typePF ? "" : " ***Spells of the Mark***. Add to my class spell lists."),
+	description: (typePF ? "##Spells of the Mark##. Add to my class spell lists. " : "") + "##Ever Hospitable##. I add +1d4 to " + (typePF ? "Cha" : "Charisma") + " (Persuasion) checks and checks with Brewer's Supplies or Cook's Utensils. ##Innkeeper's Magic##. I always have *Purify Food and Drink* and *Unseen Servant* prepared, and " + (typePF ? "at" : "from") + " level 3 also *Calm Emotions*. I can cast each " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot." + (typePF ? "" : " ##Spells of the Mark##. Add to my class spell lists."),
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ever Hospitable***. When you make a Charisma (Persuasion) check or an ability check using Brewer's Supplies or Cook's Utensils, you can roll 1d4 and add the number rolled to the ability check.",
@@ -2767,10 +2767,10 @@ FeatsList["mark of making"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of making"); },
 	description: [
-		"***Artisan's Intuition***. I add +1d4 to " + (typePF ? "Intelligence" : "Int") + " (Arcana) checks and checks with Artisan's Tools.",
-		"***Spellsmith***. I know the *Mending* cantrip. I always have *Magic Weapon* prepared, which I can cast " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
-	].join("\n"),
+		"##Artisan's Intuition##. I add +1d4 to " + (typePF ? "Intelligence" : "Int") + " (Arcana) checks and checks with Artisan's Tools.",
+		"##Spellsmith##. I know the *Mending* cantrip. I always have *Magic Weapon* prepared, which I can cast " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Artisan's Intuition***. When you make an Intelligence (Arcana) check or an ability check using Artisan's Tools, you can roll 1d4 and add the number rolled to the ability check.",
@@ -2814,11 +2814,11 @@ FeatsList["mark of passage"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of passage"); },
 	description: [
-		"***Courier's Speed***. My Speed increases by 5 ft.",
-		"***Intuitive Motion***. I can add +1d4 to Strength (Athletics) and Dexterity (Acrobatics) checks." + (typePF ? " " : "\n") +
-		"***Magical Passage***. I always have *Misty Step* prepared. I can cast it 1/LR without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
-	].join("\n"),
+		"##Courier's Speed##. My Speed increases by 5 ft.",
+		"##Intuitive Motion##. I can add +1d4 to Strength (Athletics) and Dexterity (Acrobatics) checks." + (typePF ? " " : "\n") +
+		"##Magical Passage##. I always have *Misty Step* prepared. I can cast it 1/LR without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Courier's Speed***. Your Speed increases by 5 feet.",
@@ -2860,9 +2860,9 @@ FeatsList["mark of scribing"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of scribing"); },
 	description: [
-		"***Gifted Scribe***. I add +1d4 to " + (typePF ? "Int" : "Intelligence") + " (History) and Calligrapher's Supplies checks.",
-		"***Scribe's Insight***. I know the *Message* cantrip. I always have *Comprehend Languages* prepared, and from level 3 also *Magic Mouth*. I can cast each " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
+		"##Gifted Scribe##. I add +1d4 to " + (typePF ? "Int" : "Intelligence") + " (History) and Calligrapher's Supplies checks.",
+		"##Scribe's Insight##. I know the *Message* cantrip. I always have *Comprehend Languages* prepared, and from level 3 also *Magic Mouth*. I can cast each " + (typePF ? "1/LR" : "once per Long Rest") + " without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
 	].join(typePF ? " " : "\n"),
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -2914,9 +2914,9 @@ FeatsList["mark of sentinel"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of sentinel"); },
 	description: [
-		"***Sentinel's Intuition***. I add +1d4 to " + (typePF ? "Wis" : "Wisdom") + " (Insight or Perception) checks.",
-		"***Guardian's Shield***. I always have *Shield* prepared. I can cast it 1/LR without a spell slot." + (typePF ? " I add spells to my class spell lists." : ""),
-		"***Vigilant Guardian (" + (typePF ? "PB" : "Prof B") + "/LR)***. As a Reaction when an attack hits a creature I see in 5 ft, I can swap places with it to be hit instead." + (typePF ? "" : " ***Spells of the Mark***. Add to my class spell lists."),
+		"##Sentinel's Intuition##. I add +1d4 to " + (typePF ? "Wis" : "Wisdom") + " (Insight or Perception) checks.",
+		"##Guardian's Shield##. I always have *Shield* prepared. I can cast it 1/LR without a spell slot." + (typePF ? " I add spells to my class spell lists." : ""),
+		"##Vigilant Guardian (" + (typePF ? "PB" : "Prof B") + "/LR)##. As a Reaction when an attack hits a creature I see in 5 ft, I can swap places with it to be hit instead." + (typePF ? "" : " ##Spells of the Mark##. Add to my class spell lists."),
 	].join(typePF ? " " : "\n"),
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -2963,9 +2963,9 @@ FeatsList["mark of shadow"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of shadow"); },
 	description: [
-		"***Cunning Intuition***. I can add +1d4 to Dexterity (Stealth) " + (typePF ? "and" : "\x26") + " Charisma (Performance) checks.",
-		"***Shape Shadows***. I know the *Minor Illusion* cantrip. I always have *Invisibility* prepared and can cast once per Long Rest without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
+		"##Cunning Intuition##. I can add +1d4 to Dexterity (Stealth) " + (typePF ? "and" : "\x26") + " Charisma (Performance) checks.",
+		"##Shape Shadows##. I know the *Minor Illusion* cantrip. I always have *Invisibility* prepared and can cast once per Long Rest without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
 	].join(typePF ? " " : "\n"),
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -3009,7 +3009,7 @@ FeatsList["mark of storm"] = {
 	type: "dragonmark",
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of storm"); },
-	description: typePF ? "***Windwright's Intuition***. I add +1d4 to Dex (Acrobatics) and Navigator's Tools checks. ***Storm's Boon***. I have Lightning dmg Resistance. ***Storm Magic***. I know the *Thunderclap* cantrip. From level 3, I always have *Gust of Wind* prepared and can cast it 1/LR without a spell slot. ***Spells of the Mark***. Add to my class spells." : "***Windwright's Intuition***. I can add +1d4 to Dexterity (Acrobatics) checks and checks with Navigator's Tools. ***Storm's Boon***. I have Resistance to Lightning damage. ***Storm Magic***. I know the *Thunderclap* cantrip. From level 3, I always have *Gust of Wind* prepared and can cast it once per Long Rest without a spell slot. ***Spells of the Mark***. Add to my class spell lists.",
+	description: typePF ? "##Windwright's Intuition##. I add +1d4 to Dex (Acrobatics) and Navigator's Tools checks. ##Storm's Boon##. I have Lightning dmg Resistance. ##Storm Magic##. I know the *Thunderclap* cantrip. From level 3, I always have *Gust of Wind* prepared and can cast it 1/LR without a spell slot. ##Spells of the Mark##. Add to my class spells." : "##Windwright's Intuition##. I can add +1d4 to Dexterity (Acrobatics) checks and checks with Navigator's Tools. ##Storm's Boon##. I have Resistance to Lightning damage. ##Storm Magic##. I know the *Thunderclap* cantrip. From level 3, I always have *Gust of Wind* prepared and can cast it once per Long Rest without a spell slot. ##Spells of the Mark##. Add to my class spell lists.",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Windwright's Intuition***. When you make a Dexterity (Acrobatics) check or an ability check using Navigator's Tools, you can roll 1d4 and add the number rolled to the ability check.",
@@ -3056,9 +3056,9 @@ FeatsList["mark of warding"] = {
 	prerequisite: "Eberron Campaign, Can't Have Another Dragonmark Feat",
 	prereqeval: function (v) { return EFA_functions.noOtherDragonmark("mark of warding"); },
 	description: [
-		"***Warder's Intuition***. I add +1d4 to " + (typePF ? "Intelligence" : "Int") + " (Investigation) checks and checks with Thieves' Tools.",
-		"***Wards and Seals***. I always have *Alarm* and *Mage Armor* prepared, and from level 3 also *Arcane Lock*. I can cast each once per Long Rest without a spell slot.",
-		"***Spells of the Mark***. Add to my class spell lists.",
+		"##Warder's Intuition##. I add +1d4 to " + (typePF ? "Intelligence" : "Int") + " (Investigation) checks and checks with Thieves' Tools.",
+		"##Wards and Seals##. I always have *Alarm* and *Mage Armor* prepared, and from level 3 also *Arcane Lock*. I can cast each once per Long Rest without a spell slot.",
+		"##Spells of the Mark##. Add to my class spell lists.",
 	].join(typePF ? " " : "\n"),
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -3109,7 +3109,7 @@ FeatsList["greater aberrant mark"] = {
 	type: "general",
 	prerequisite: "Level 4+, Aberrant Dragonmark Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("aberrant dragonmark") !== -1; },
-	description: "***Improved Fortitude***. Aberrant Fortitude now adds +1d6 and recharges on a Short Rest. ***Mark of Inspiration (" + (typePF ? "Prof B/LR" : "Proficiency Bonus/Long Rest") + ")***. When I cast a cantrip, I can roll and expend 1 or 2 HD to gain " + (typePF ? "Temp HP" : "Temporary Hit Points") + " equal to the roll + my " + (typePF ? "Con" : "Constitution") + " mod and deal the roll as Force damage to a creature of my choice within 30 ft. [+1 " + (typePF ? "Con" : "Constitution") + "]",
+	description: "##Improved Fortitude##. Aberrant Fortitude now adds +1d6 and recharges on a Short Rest. ##Mark of Inspiration (" + (typePF ? "Prof B/LR" : "Proficiency Bonus/Long Rest") + ")##. When I cast a cantrip, I can roll and expend 1 or 2 HD to gain " + (typePF ? "Temp HP" : "Temporary Hit Points") + " equal to the roll + my " + (typePF ? "Con" : "Constitution") + " mod and deal the roll as Force damage to a creature of my choice within 30 ft. [+1 " + (typePF ? "Con" : "Constitution") + "]",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase your Constitution score by 1, to a maximum of 20.",
@@ -3148,9 +3148,9 @@ FeatsList["greater mark of detection"] = {
 	prerequisite: "Level 4+, Mark of Detection Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of detection") !== -1; },
 	description: [
-		"***Improved Intuition***. Deductive Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Shared Detection***. When I cast *See Invisibility* with my Magical Detection without a spell slot, I can choose a creature I can see within 30 ft to also gain the spell's benefits for its duration.",
-	].join("\n"),
+		"##Improved Intuition##. Deductive Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Shared Detection##. When I cast *See Invisibility* with my Magical Detection without a spell slot, I can choose a creature I can see within 30 ft to also gain the spell's benefits for its duration.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3189,9 +3189,9 @@ FeatsList["greater mark of finding"] = {
 	prerequisite: "Level 4+, Mark of Finding Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of finding") !== -1; },
 	description: [
-		"***Improved Intuition***. Hunter's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Improved Finding***. When I cast *Hunter's Mark* with my Finder's Magic without a spell slot, its range is doubled and I can have the target not benefit from the Invisible condition for the duration.",
-	].join("\n"),
+		"##Improved Intuition##. Hunter's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Improved Finding##. When I cast *Hunter's Mark* with my Finder's Magic without a spell slot, its range is doubled and I can have the target not benefit from the Invisible condition for the duration.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3231,7 +3231,7 @@ FeatsList["greater mark of handling"] = {
 	type: "general",
 	prerequisite: "Level 4+, Mark of Handling Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of handling") !== -1; },
-	description: (typePF ? "***Wild Intuition***. Uses 1d6." : "***Improved Intuition***. Wild Intuition uses 1d6.") + " ***" + (typePF ? "" : "Improved ") + "Handling***. After I hit " + (typePF ? "in melee" : "a melee attack") + " while on my mount, it can use a Reaction to move its Speed or attack once. ***Subdue Animal (Prof B/LR)***. As a Magic action, a Beast or Monstrosity I see " + (typePF ? "in" : "within") + " 30 ft must make a DC 10 Wis save (8+Wis+Prof B) or be Frightened until my next turn starts.",
+	description: (typePF ? "##Wild Intuition##. Uses 1d6." : "##Improved Intuition##. Wild Intuition uses 1d6.") + " ##" + (typePF ? "" : "Improved ") + "Handling##. After I hit " + (typePF ? "in melee" : "a melee attack") + " while on my mount, it can use a Reaction to move its Speed or attack once. ##Subdue Animal (Prof B/LR)##. As a Magic action, a Beast or Monstrosity I see " + (typePF ? "in" : "within") + " 30 ft must make a DC 10 Wis save (8+Wis+Prof B) or be Frightened until my next turn starts.",
 	calculate: "var dc = 8 + Number(How('Proficiency Bonus')) + Number(What('Wis Mod')); event.value = event.value.replace(/DC \\d+/, 'DC ' + dc);",
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -3253,9 +3253,9 @@ FeatsList["greater mark of healing"] = {
 	prerequisite: "Level 4+, Mark of Healing Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of healing") !== -1; },
 	description: [
-		"***Improved Intuition***. Medical Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Improved Healing***. I can use Healing Touch to cast *Cure Wounds* without a spell slot a number of times equal to my Proficiency Bonus per Long Rest. When I cast *Cure Wounds*, I can treat any 1 or 2 rolled for the HP restored as a 3.",
-	].join("\n"),
+		"##Improved Intuition##. Medical Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Improved Healing##. I can use Healing Touch to cast *Cure Wounds* without a spell slot a number of times equal to my Proficiency Bonus per Long Rest. When I cast *Cure Wounds*, I can treat any 1 or 2 rolled for the HP restored as a 3.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3274,9 +3274,9 @@ FeatsList["greater mark of hospitality"] = {
 	prerequisite: "Level 4+, Mark of Hospitality Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of hospitality") !== -1; },
 	description: [
-		"***Improved Intuition***. Ever Hospitable now adds +1d6" + (typePF ? ", not +1d4." : " instead of +1d4."),
-		"***Improved Hospitality***. Once per Long Rest when I cast *Purify Food and Drink*, I can forgo its normal effect to instead refresh each creature of my choice within 30 ft. They each lose 1 level of Exhaustion and gain 2 Temporary " + (typePF ? "HP (Prof Bonus + ABI mod)." : "Hit Points (Prof Bonus + ABILITY mod)."),
-	].join("\n"),
+		"##Improved Intuition##. Ever Hospitable now adds +1d6" + (typePF ? ", not +1d4." : " instead of +1d4."),
+		"##Improved Hospitality##. Once per Long Rest when I cast *Purify Food and Drink*, I can forgo its normal effect to instead refresh each creature of my choice within 30 ft. They each lose 1 level of Exhaustion and gain 2 Temporary " + (typePF ? "HP (Prof Bonus + ABI mod)." : "Hit Points (Prof Bonus + ABILITY mod)."),
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3340,9 +3340,9 @@ FeatsList["greater mark of making"] = {
 	prerequisite: "Level 4+, Mark of Making Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of making") !== -1; },
 	description: [
-		"***Improved Intuition***. Artisan's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Improved Making***. When I use the Spellsmith benefit of my Mark of Making feat to cast *Magic Weapon* without a spell slot, I cast the spell as its level 3 version.",
-	].join("\n"),
+		"##Improved Intuition##. Artisan's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Improved Making##. When I use the Spellsmith benefit of my Mark of Making feat to cast *Magic Weapon* without a spell slot, I cast the spell as its level 3 version.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3380,9 +3380,9 @@ FeatsList["greater mark of passage"] = {
 	prerequisite: "Level 4+, Mark of Passage Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of passage") !== -1; },
 	description: [
-		"***Improved Intuition***. Intuitive Motion now adds +1d6" + (typePF ? ", not +1d4." : " instead of +1d4."),
-		"***Improved Passage***. When I use Magical Passage to cast *Misty Step* without a spell slot, up to two willing creatures I can see within 30 ft can each use a Reaction to also teleport up to 30 ft to an empty space they can see.",
-	].join("\n"),
+		"##Improved Intuition##. Intuitive Motion now adds +1d6" + (typePF ? ", not +1d4." : " instead of +1d4."),
+		"##Improved Passage##. When I use Magical Passage to cast *Misty Step* without a spell slot, up to two willing creatures I can see within 30 ft can each use a Reaction to also teleport up to 30 ft to an empty space they can see.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3421,9 +3421,9 @@ FeatsList["greater mark of scribing"] = {
 	prerequisite: "Level 4+, Mark of Scribing Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of scribing") !== -1; },
 	description: [
-		"***Improved Intuition***. Gifted Scribe now adds +1d6" + (typePF ? ", not +1d4." : " instead of +1d4."),
-		"***Inspired Scribing***. Once per Long Rest when I cast *Comprehend Languages*, I can choose three willing creatures I see within 30 ft to also gain its benefits, and we can communicate telepathically within 1 mile of each other for its duration.",
-	].join("\n"),
+		"##Improved Intuition##. Gifted Scribe now adds +1d6" + (typePF ? ", not +1d4." : " instead of +1d4."),
+		"##Inspired Scribing##. Once per Long Rest when I cast *Comprehend Languages*, I can choose three willing creatures I see within 30 ft to also gain its benefits, and we can communicate telepathically within 1 mile of each other for its duration.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3441,9 +3441,9 @@ FeatsList["greater mark of sentinel"] = {
 	prerequisite: "Level 4+, Mark of Sentinel Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of sentinel") !== -1; },
 	description: [
-		"***Improved Intuition***. Sentinel's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Improved Sentinel***. When I use my Vigilant Guardian benefit of my Mark of Sentinel feat, I can also make one attack with a weapon or an Unarmed Strike as part of that same Reaction.",
-	].join("\n"),
+		"##Improved Intuition##. Sentinel's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Improved Sentinel##. When I use my Vigilant Guardian benefit of my Mark of Sentinel feat, I can also make one attack with a weapon or an Unarmed Strike as part of that same Reaction.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3458,9 +3458,9 @@ FeatsList["greater mark of shadow"] = {
 	prerequisite: "Level 4+, Mark of Shadow Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of shadow") !== -1; },
 	description: [
-		"***Improved Intuition***. Cunning Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Improved Shadow***. When I use the Shape Shadows benefit of my Mark of Shadow feat to cast *Invisibility* without a spell slot, I cast the spell as its level 3 version.",
-	].join("\n"),
+		"##Improved Intuition##. Cunning Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Improved Shadow##. When I use the Shape Shadows benefit of my Mark of Shadow feat to cast *Invisibility* without a spell slot, I cast the spell as its level 3 version.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3498,9 +3498,9 @@ FeatsList["greater mark of storm"] = {
 	prerequisite: "Level 4+, Mark of Storm Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of storm") !== -1; },
 	description: [
-		"***Improved Intuition***. Windwright's Intuition now adds " + (typePF ? "d6 not d4." : "+1d6 instead of +1d4."),
-		"***Improved Storm***. When I use the Storm Magic benefit of my Mark of Storm feat to cast *Gust of Wind* without a spell slot, I also gain a Fly Speed of 60 ft for the duration of the spell.",
-	].join("\n"),
+		"##Improved Intuition##. Windwright's Intuition now adds " + (typePF ? "d6 not d4." : "+1d6 instead of +1d4."),
+		"##Improved Storm##. When I use the Storm Magic benefit of my Mark of Storm feat to cast *Gust of Wind* without a spell slot, I also gain a Fly Speed of 60 ft for the duration of the spell.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3542,9 +3542,9 @@ FeatsList["greater mark of warding"] = {
 	prerequisite: "Level 4+, Mark of Warding Feat",
 	prereqeval: function (v) { return v.characterLevel >= 4 && CurrentFeats.known.indexOf("mark of warding") !== -1; },
 	description: [
-		"***Improved Intuition***. Warder's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
-		"***Improved Warding (Proficiency Bonus per Long Rest)***. As a Reaction when a creature makes an attack against me or a creature I can see within 30 ft, I can impose Disadvantage on that attack roll.",
-	].join("\n"),
+		"##Improved Intuition##. Warder's Intuition now adds " + (typePF ? "1d6, not 1d4." : "+1d6 instead of +1d4."),
+		"##Improved Warding (Proficiency Bonus per Long Rest)##. As a Reaction when a creature makes an attack against me or a creature I can see within 30 ft, I can impose Disadvantage on that attack roll.",
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 20.",
@@ -3571,7 +3571,7 @@ FeatsList["potent dragonmark"] = {
 		}
 		return false;
 	},
-	description: "***Dragonmark Preparation***. I always have the Dragonmark's Spells of the Mark prepared. ***Dragonmark Spellcasting***. I have an extra spell slot that I can use only for prepared spells from my Dragonmark" + (typePF ? "" : " feat") + " or this feat. The spell slot" + (typePF ? "" : "'s level") + " is half my level (round up, max level 5) and I regain it after a Short Rest" + (typePF ? "." : " (see Limited Features)."),
+	description: "##Dragonmark Preparation##. I always have the Dragonmark's Spells of the Mark prepared. ##Dragonmark Spellcasting##. I have an extra spell slot that I can use only for prepared spells from my Dragonmark" + (typePF ? "" : " feat") + " or this feat. The spell slot" + (typePF ? "" : "'s level") + " is half my level (round up, max level 5) and I regain it after a Short Rest" + (typePF ? "." : " (see Limited Features)."),
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase the spellcasting ability score used by your Dragonmark feat by 1, to a maximum of 20.",
@@ -3752,7 +3752,7 @@ FeatsList["boon of siberys"] = {
 	description: [
 		"When I gain this feat, I choose a level 8 or lower Sorcerer spell or a spell from the feat's table, and Intelligence, Wisdom, or Charisma as my spellcasting ability for it.",
 		"I always have this spell prepared and can cast it once per Short Rest without a spell slot or spell components.",
-	].join("\n"),
+	],
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 30.",

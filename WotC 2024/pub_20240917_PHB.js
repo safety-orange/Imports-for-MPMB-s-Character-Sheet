@@ -4429,11 +4429,11 @@ RaceList["aasimar"] = {
 				note: [
 					"As a Bonus Action once per Long Rest, I can transform using one of the options below (choose the option each time). This lasts for 1 min or until I end it (no action).",
 					"While transformed, once on each of my turns when I deal damage with an attack or spell, I can deal my Proficiency Bonus in extra damage to one target. This extra damage's type is Necrotic for Necrotic Shroud, or Radiant for Heavenly Wings and Inner Radiance.",
-					" **\u2022 Heavenly Wings**. Two spectral wings sprout from my back temporarily. Until the transformation ends, I have a Fly Speed equal to my Speed.",
+					" \u2022 **Heavenly Wings**. Two spectral wings sprout from my back temporarily. Until the transformation ends, I have a Fly Speed equal to my Speed.",
 					"While transformed like this, the extra damage on attacks/spells mentioned above is Radiant.",
-					" **\u2022 Inner Radiance**. Searing light temporarily radiates from my eyes and mouth. For the duration, I shed Bright Light in a 10-ft radius and Dim Light for an additional 10 ft, and at the end of each of my turns, each creature within 10 ft of me takes Radiant damage equal to my Proficiency Bonus",
+					" \u2022 **Inner Radiance**. Searing light temporarily radiates from my eyes and mouth. For the duration, I shed Bright Light in a 10-ft radius and Dim Light for an additional 10 ft, and at the end of each of my turns, each creature within 10 ft of me takes Radiant damage equal to my Proficiency Bonus",
 					"While transformed like this, the extra damage on attacks/spells mentioned above is Radiant.",
-					" **\u2022 Necrotic Shroud**. My eyes briefly become pools of darkness, and flightless wings sprout from my back temporarily. Creatures other than my allies within 10 ft of me must succeed on a Charisma saving throw (DC 8 + Cha mod + Prof Bonus) or have the Frightened condition until the end of my next turn.",
+					" \u2022 **Necrotic Shroud**. My eyes briefly become pools of darkness, and flightless wings sprout from my back temporarily. Creatures other than my allies within 10 ft of me must succeed on a Charisma saving throw (DC 8 + Cha mod + Prof Bonus) or have the Frightened condition until the end of my next turn.",
 					"While transformed like this, the extra damage on attacks/spells mentioned above is Necrotic.",
 				],
 				additional: "1\xD7 per Long Rest",
@@ -6268,7 +6268,7 @@ FeatsList["boon of energy resistance"] = {
 	type: "epic boon",
 	prerequisite: "Level 19+",
 	prereqeval: function (v) { return v.characterLevel >= 19; },
-	description: "I gain ***Resistance*** to two non-physical damage types, which I can change after a Long Rest. ***Energy Redirection***. As a Reaction when I take these types of damage, I can have a creature I can see within 60 ft make a DC 13 Dex save (8" + (typePF ? "+Con mod+Prof B" : " + Con mod + Prof Bonus") + "), or take 2d12+0 (Con mod) damage of the same type.",
+	description: "I gain ##Resistance## to two non-physical damage types, which I can change after a Long Rest. ##Energy Redirection##. As a Reaction when I take these types of damage, I can have a creature I can see within 60 ft make a DC 13 Dex save (8" + (typePF ? "+Con mod+Prof B" : " + Con mod + Prof Bonus") + "), or take 2d12+0 (Con mod) damage of the same type.",
 	calculate: 'var conMod = Number(What("Con Mod")); var dc = 8 + conMod + Number(How("Proficiency Bonus")); var conModStr = conMod > 0 ? "+" + conMod : conMod === 0 ? "" : conMod; event.value = event.value.replace(/DC \\d+/, "DC " + dc).replace(/2d12([+-]\\d+)?/, "2d12" + conModStr);',
 	descriptionFull: [
 		"You gain the following benefits.",
@@ -6347,7 +6347,7 @@ FeatsList["boon of speed"] = {
 	type: "epic boon",
 	prerequisite: "Level 19+",
 	prereqeval: function (v) { return v.characterLevel >= 19; },
-	description: "***Escape Artist***. As a Bonus Action, I can take the Disengage action, which also ends the Grappled condition on me.\n***Quickness***. My Speed increases by 30 ft.",
+	description: "##Escape Artist##. As a Bonus Action, I can take the Disengage action, which also ends the Grappled condition on me.\n##Quickness##. My Speed increases by 30 ft.",
 	descriptionFull: [
 		"You gain the following benefits.",
 		"***Ability Score Increase***. Increase one ability score of your choice by 1, to a maximum of 30.",
